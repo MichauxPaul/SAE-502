@@ -4192,3 +4192,984 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.09.11-08.57.12:718][507]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.09.11-08.57.12:718][507]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3631.250488, Update Interval: 350.787689
 [2026.09.11-08.58.45:348][785]LogDerivedDataCache: C:/Users/Micpl/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:33.472 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 17361 files in 17699 folders with total size 495 MiB.
+[2026.09.11-09.03.39:079][667]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4017.938965
+[2026.09.11-09.03.40:076][669]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.11-09.03.40:077][670]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4018.607422, Update Interval: 313.063141
+[2026.09.11-09.07.04:281][282]LogSlate: Window 'Content Browser' being destroyed
+[2026.09.11-09.07.04:296][282]LogSlate: Window 'Content Browser' being destroyed
+[2026.09.11-09.09.29:296][142]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4368.151855
+[2026.09.11-09.09.29:497][154]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.11-09.09.29:497][154]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4368.335449, Update Interval: 354.863739
+[2026.09.11-09.09.58:564][525]LogFab: Display: Logging in using persist
+[2026.09.11-09.09.58:895][533]LogEOSSDK: LogEOSAuth: UpdateUserAuthToken: User ClientId: xyz...459 AccountId: 5c9...981 Access[Expires: 2026.09.11-11.09.58 Remaining: 7200.53] Refresh[Expires: 2027-03-10T08:06:29.161Z Remaining: 15548191.16] State: Valid
+[2026.09.11-09.09.58:912][534]LogEOSSDK: LogEOSAuth: UserAuthGenerated: Received FUserAuthToken
+[2026.09.11-09.09.59:128][545]LogEOSSDK: LogEOSAuth: UserAuthGenerated: Login complete: EOS_Success
+[2026.09.11-09.09.59:128][545]LogFab: Display: User logged in
+[2026.09.11-09.09.59:128][545]LogFab: Display: User client id: xyza7891REBVsEqSJRRNXmlS7EQHM459
+[2026.09.11-09.12.25:688][428]LogWebBrowser: Deleting browser for Url=https://quixel.com/?code=69d74163452c4651bcfb1e0642b3a221.
+[2026.09.11-09.12.25:747][428]LogWebBrowser: Deleting browser for Url=https://quixel.com/?code=90db0b5e9a334781af697650357ec3aa.
+[2026.09.11-09.12.25:816][428]LogUObjectHash: Compacting FUObjectHashTables data took   2.38ms
+[2026.09.11-09.12.25:825][428]LogFileHelpers: Editor autosave (incl. external actors) for '/Temp/Untitled_1' took 0.301
+[2026.09.11-09.15.11:006][312]LogFab: Display: Add listing to project - 5721ef78-2815-4547-b76e-b1b0817f0b82
+[2026.09.11-09.15.11:006][312]LogFab: Display: Listing type - gltf
+[2026.09.11-09.15.27:747][269]LogFab: Display: ../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/Fab/Materials already exists
+[2026.09.11-09.15.27:796][269]LogStreaming: Display: FlushAsyncLoading(672): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.15.27:803][269]LogInterchangeEngine: Display: Interchange import: Using stack [OverridePipeline] to import.
+[2026.09.11-09.15.27:807][269]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/Micpl/AppData/Local/Temp/FabLibrary/5721ef78-2815-4547-b76e-b1b0817f0b82/ground_roots_vliucgi_4k_ue_high_extracted/vliucgi_tier_1.gltf]
+[2026.09.11-09.15.27:907][271]LogStreaming: Display: FlushAsyncLoading(673): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.15.28:418][301]LogStreaming: Display: FlushAsyncLoading(677): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.15.28:791][303]LogTexture: Display: Building texture TwoD: /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_B.T_vliucgi_4K_B (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 1120.999983 MB), EncodeSpeed: Fast
+[2026.09.11-09.15.28:792][303]LogTexture: Display: Building texture TwoD: /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_N.T_vliucgi_4K_N (TFO_BC5, 4096x4096 x1x1x1) (Required Memory Estimate: 1152.999984 MB), EncodeSpeed: Fast
+[2026.09.11-09.15.28:793][303]LogTexture: Display: Building texture TwoD: /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_ORM.T_vliucgi_4K_ORM (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 1120.999983 MB), EncodeSpeed: Fast
+[2026.09.11-09.15.28:860][305]LogTexture: Display: Building texture TwoD: /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_H.T_vliucgi_4K_H (TFO_BC4, 4096x4096 x1x1x1) (Required Memory Estimate: 1035.666651 MB), EncodeSpeed: Fast
+[2026.09.11-09.15.30:260][373]LogInterchangeEngine: Display: Interchange import completed [C:/Users/Micpl/AppDa...4k_ue_high_extracted/vliucgi_tier_1.gltf]
+[2026.09.11-09.15.30:550][373]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.09.11-09.16.22:566][117]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4781.419434
+[2026.09.11-09.16.22:782][130]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.11-09.16.22:782][131]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4781.620605, Update Interval: 326.886200
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: ================================================
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Total job queries 4 520, among them cache hits 1 613 (35.69%), DDC hits 1 856 (41.06%), Duplicates 409 (9.05%)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Tracking 2 498 distinct input hashes that result in 1 652 distinct outputs (66.13%)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: RAM used: 17,78 MiB of 819,20 MiB budget. Usage: 2.17%
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Shaders Compiled: 642
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Jobs assigned 642, completed 642 (100%)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Average time worker was idle: 46.53 s
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Time job spent in pending queue: average 2.14 s, longest 13.07 s
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Job execution time: average 1.11 s, max 5.69 s
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Job life time (pending + execution): average 3.25 s, max 13.78
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Shader code size: total 6,728 MiB, numShaders 674, average 10,221 KiB, min 2,105 KiB, max 64,676 KiB
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 116.44 s
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Jobs were issued in 636 batches (only local compilation was used), average 1.01 jobs/batch
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Average processing rate: 5.51 jobs/sec
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Total thread time: 611,096 s
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Total thread preprocess time: 170,794 s
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Percentage time preprocessing: 27.95%
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Effective parallelization: 5.25 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.655996
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled   15 times, average 2.50 sec, max 4.37 sec, min 0.83 sec)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   17 times, average 2.17 sec, max 5.35 sec, min 1.56 sec)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled   47 times, average 2.04 sec, max 4.10 sec, min 0.96 sec)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled   13 times, average 2.02 sec, max 3.37 sec, min 1.66 sec)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 1.75 sec, max 1.75 sec, min 1.75 sec)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 15.70% of total time (compiled   47 times, average 2.04 sec, max 4.10 sec, min 0.96 sec)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display:                                                 FLumenCardPS - 12.22% of total time (compiled   63 times, average 1.19 sec, max 3.27 sec, min 0.23 sec)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 11.29% of total time (compiled   78 times, average 0.88 sec, max 4.98 sec, min 0.28 sec)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display:                                             FDebugViewModePS - 6.51% of total time (compiled   30 times, average 1.33 sec, max 1.69 sec, min 0.77 sec)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 6.14% of total time (compiled   15 times, average 2.50 sec, max 4.37 sec, min 0.83 sec)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: === Material stats ===
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Materials Translated:    296
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Material Total Translate Time: 1.11 s
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Material Translation Only: 0.56 s (51%)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.09.11-09.17.57:802][470]LogShaderCompilers: Display: ================================================
+[2026.09.11-09.18.43:375][903]LogAssetEditorSubsystem: Opening Asset editor for MaterialInstanceConstant /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi.MI_vliucgi
+[2026.09.11-09.18.43:509][903]LogStreaming: Display: FlushAsyncLoading(678): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.18.43:703][903]LogStaticMesh: Display: Building static mesh Floor_Mesh (Required Memory Estimate: 0.022237 MB)...
+[2026.09.11-09.18.43:719][903]LogStaticMesh: Display: Building static mesh Sphere_inversenormals (Required Memory Estimate: 1.522745 MB)...
+[2026.09.11-09.18.43:723][903]LogStaticMesh: Built static mesh [0.02s] /Engine/EditorMeshes/AssetViewer/Floor_Mesh.Floor_Mesh
+[2026.09.11-09.18.43:733][903]LogStaticMesh: Built static mesh [0.02s] /Engine/EditorMeshes/AssetViewer/Sphere_inversenormals.Sphere_inversenormals
+[2026.09.11-09.18.50:494][161]LogSlate: Window 'MI_vliucgi' being destroyed
+[2026.09.11-09.19.45:667][725]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.09.11-09.19.45:742][725]LogFileHelpers: Saving Package: /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi
+[2026.09.11-09.19.45:744][725]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi] ([1] browsable assets)...
+[2026.09.11-09.19.45:823][725]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi.MI_vliucgi]
+[2026.09.11-09.19.45:823][725]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi]
+[2026.09.11-09.19.45:951][725]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2026.09.11-09.19.46:125][725]LogUObjectHash: Compacting FUObjectHashTables data took   1.18ms
+[2026.09.11-09.19.46:158][725]LogSavePackage: Moving output files for package: /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi
+[2026.09.11-09.19.46:158][725]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/MI_vliucgi658EBEBE47E229500B6723A5724C09C9.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi.uasset'
+[2026.09.11-09.19.46:187][725]LogFileHelpers: InternalPromptForCheckoutAndSave took 519.815 ms (total: 1:38 min)
+[2026.09.11-09.19.46:267][725]LogContentValidation: Enabled validators:
+[2026.09.11-09.19.46:268][725]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.09.11-09.19.46:268][725]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.09.11-09.19.46:268][725]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.09.11-09.19.46:268][725]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.09.11-09.19.46:268][725]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.09.11-09.19.46:268][725]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.09.11-09.19.46:268][725]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.09.11-09.19.46:268][725]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.09.11-09.19.46:268][725]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.09.11-09.19.46:268][725]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.09.11-09.19.46:271][725]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.09.11-09.19.46:276][725]AssetCheck: /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi Validating asset
+[2026.09.11-09.19.46:276][725]LogContentValidation: Validated asset counts for 9 validators:
+[2026.09.11-09.19.46:277][725]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.09.11-09.19.46:277][725]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.09.11-09.19.46:277][725]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.09.11-09.19.46:277][725]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.09.11-09.19.46:277][725]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.09.11-09.19.46:277][725]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.09.11-09.19.46:277][725]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.09.11-09.19.46:277][725]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.09.11-09.19.46:277][725]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.09.11-09.19.46:303][725]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SourceControl/UncontrolledChangelists.json
+[2026.09.11-09.20.50:830][250]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.09.11-09.20.50:894][250]LogFileHelpers: Saving Package: /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi
+[2026.09.11-09.20.50:894][250]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi] ([1] browsable assets)...
+[2026.09.11-09.20.50:965][250]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi.MI_vliucgi]
+[2026.09.11-09.20.50:965][250]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi]
+[2026.09.11-09.20.50:997][250]LogUObjectHash: Compacting FUObjectHashTables data took   0.38ms
+[2026.09.11-09.20.51:040][250]LogUObjectHash: Compacting FUObjectHashTables data took   0.47ms
+[2026.09.11-09.20.51:052][250]LogSavePackage: Moving output files for package: /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi
+[2026.09.11-09.20.51:053][250]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/MI_vliucgi70E431F947EAF707C0AAAB9764A8CCAF.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi.uasset'
+[2026.09.11-09.20.51:068][250]LogFileHelpers: InternalPromptForCheckoutAndSave took 238.059 ms (total: 1:38 min)
+[2026.09.11-09.20.51:128][250]LogContentValidation: Enabled validators:
+[2026.09.11-09.20.51:128][250]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.09.11-09.20.51:128][250]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.09.11-09.20.51:128][250]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.09.11-09.20.51:128][250]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.09.11-09.20.51:128][250]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.09.11-09.20.51:128][250]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.09.11-09.20.51:128][250]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.09.11-09.20.51:128][250]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.09.11-09.20.51:128][250]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.09.11-09.20.51:128][250]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.09.11-09.20.51:128][250]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.09.11-09.20.51:128][250]AssetCheck: /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Materials/MI_vliucgi Validating asset
+[2026.09.11-09.20.51:128][250]LogContentValidation: Validated asset counts for 9 validators:
+[2026.09.11-09.20.51:129][250]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.09.11-09.20.51:129][250]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.09.11-09.20.51:129][250]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.09.11-09.20.51:129][250]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.09.11-09.20.51:129][250]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.09.11-09.20.51:129][250]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.09.11-09.20.51:129][250]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.09.11-09.20.51:129][250]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.09.11-09.20.51:129][250]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: ================================================
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Total job queries 4 552, among them cache hits 1 635 (35.92%), DDC hits 1 856 (40.77%), Duplicates 409 (8.99%)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Tracking 2 508 distinct input hashes that result in 1 660 distinct outputs (66.19%)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: RAM used: 17,84 MiB of 819,20 MiB budget. Usage: 2.18%
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Shaders Compiled: 652
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Jobs assigned 652, completed 652 (100%)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Average time worker was idle: 46.41 s
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Time job spent in pending queue: average 2.11 s, longest 13.07 s
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Job execution time: average 1.11 s, max 5.69 s
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Job life time (pending + execution): average 3.22 s, max 13.78
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Shader code size: total 6,812 MiB, numShaders 684, average 10,199 KiB, min 2,105 KiB, max 64,676 KiB
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 118.33 s
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Jobs were issued in 646 batches (only local compilation was used), average 1.01 jobs/batch
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Average processing rate: 5.51 jobs/sec
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Total thread time: 616,084 s
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Total thread preprocess time: 171,716 s
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Percentage time preprocessing: 27.87%
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Effective parallelization: 5.21 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.650828
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled   15 times, average 2.50 sec, max 4.37 sec, min 0.83 sec)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   17 times, average 2.17 sec, max 5.35 sec, min 1.56 sec)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled   13 times, average 2.02 sec, max 3.37 sec, min 1.66 sec)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled   49 times, average 2.00 sec, max 4.10 sec, min 0.94 sec)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 1.75 sec, max 1.75 sec, min 1.75 sec)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 15.91% of total time (compiled   49 times, average 2.00 sec, max 4.10 sec, min 0.94 sec)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display:                                                 FLumenCardPS - 12.26% of total time (compiled   65 times, average 1.16 sec, max 3.27 sec, min 0.23 sec)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 11.34% of total time (compiled   80 times, average 0.87 sec, max 4.98 sec, min 0.28 sec)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display:                                             FDebugViewModePS - 6.46% of total time (compiled   30 times, average 1.33 sec, max 1.69 sec, min 0.77 sec)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 6.09% of total time (compiled   15 times, average 2.50 sec, max 4.37 sec, min 0.83 sec)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: === Material stats ===
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Materials Translated:    300
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Material Total Translate Time: 1.12 s
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Material Translation Only: 0.57 s (51%)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.09.11-09.20.57:812][602]LogShaderCompilers: Display: ================================================
+[2026.09.11-09.22.36:060][254]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Old_Wooden_Barn__House_4_/ruined_house_4/StaticMeshes/ruined_house_4.ruined_house_4
+[2026.09.11-09.22.36:060][254]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Old_Wooden_Barn__House_4_/ruined_house_4/StaticMeshes/ruined_house_4.ruined_house_4
+[2026.09.11-09.22.36:068][254]LogActorFactory: Actor Factory spawned StaticMesh /Game/Fab/Old_Wooden_Barn__House_4_/ruined_house_4/StaticMeshes/ruined_house_4.ruined_house_4 as actor: StaticMeshActor /Temp/Untitled_1.Untitled_1:PersistentLevel.StaticMeshActor_0
+[2026.09.11-09.22.36:213][255]LogD3D12RHI: Waited for PSO creation for 100.000000ms
+[2026.09.11-09.22.36:216][255]LogD3D12RHI: Waited for PSO creation for 100.000000ms
+[2026.09.11-09.22.36:232][256]LogD3D12RHI: Waited for PSO creation for 100.000000ms
+[2026.09.11-09.22.36:244][256]LogD3D12RHI: Waited for PSO creation for 100.000000ms
+[2026.09.11-09.22.38:512][378]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
+[2026.09.11-09.22.38:518][378]LogEditorActor: Deleted 0 Actors (0.042 secs)
+[2026.09.11-09.22.38:524][378]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Old_Wooden_Barn__House_4_/ruined_house_4/StaticMeshes/ruined_house_4.ruined_house_4
+[2026.09.11-09.22.38:524][378]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Old_Wooden_Barn__House_4_/ruined_house_4/StaticMeshes/ruined_house_4.ruined_house_4
+[2026.09.11-09.22.38:537][378]LogActorFactory: Actor Factory spawned StaticMesh /Game/Fab/Old_Wooden_Barn__House_4_/ruined_house_4/StaticMeshes/ruined_house_4.ruined_house_4 as actor: StaticMeshActor /Temp/Untitled_1.Untitled_1:PersistentLevel.StaticMeshActor_UAID_60CF84D2E432AA0003_1263622752
+[2026.09.11-09.22.38:603][378]LogPSOHitching: Encountered 150 PSO creation hitches so far (109 graphics, 41 compute). 0 of them were precached.
+[2026.09.11-09.22.43:942][691]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5162.791504
+[2026.09.11-09.22.44:157][704]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.11-09.22.44:157][704]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5162.989258, Update Interval: 313.392731
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: ================================================
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Total job queries 4 566, among them cache hits 1 637 (35.85%), DDC hits 1 861 (40.76%), Duplicates 409 (8.96%)
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Tracking 2 520 distinct input hashes that result in 1 670 distinct outputs (66.27%)
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: RAM used: 17,91 MiB of 819,20 MiB budget. Usage: 2.19%
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Shaders Compiled: 659
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Jobs assigned 659, completed 659 (100%)
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Average time worker was idle: 47.32 s
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Time job spent in pending queue: average 2.08 s, longest 13.07 s
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Job execution time: average 1.11 s, max 5.69 s
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Job life time (pending + execution): average 3.19 s, max 13.78
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Shader code size: total 6,87 MiB, numShaders 691, average 10,182 KiB, min 2,105 KiB, max 64,676 KiB
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 120.60 s
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Jobs were issued in 653 batches (only local compilation was used), average 1.01 jobs/batch
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Average processing rate: 5.46 jobs/sec
+[2026.09.11-09.23.57:820][ 55]LogShaderCompilers: Display: Total thread time: 619,045 s
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: Total thread preprocess time: 172,131 s
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: Percentage time preprocessing: 27.81%
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: Effective parallelization: 5.13 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.641647
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled   15 times, average 2.50 sec, max 4.37 sec, min 0.83 sec)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   17 times, average 2.17 sec, max 5.35 sec, min 1.56 sec)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled   13 times, average 2.02 sec, max 3.37 sec, min 1.66 sec)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled   50 times, average 1.98 sec, max 4.10 sec, min 0.87 sec)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 1.75 sec, max 1.75 sec, min 1.75 sec)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 15.98% of total time (compiled   50 times, average 1.98 sec, max 4.10 sec, min 0.87 sec)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display:                                                 FLumenCardPS - 12.25% of total time (compiled   66 times, average 1.15 sec, max 3.27 sec, min 0.23 sec)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 11.35% of total time (compiled   81 times, average 0.87 sec, max 4.98 sec, min 0.28 sec)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display:                                             FDebugViewModePS - 6.43% of total time (compiled   30 times, average 1.33 sec, max 1.69 sec, min 0.77 sec)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 6.06% of total time (compiled   15 times, average 2.50 sec, max 4.37 sec, min 0.83 sec)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: === Material stats ===
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: Materials Translated:    300
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: Material Total Translate Time: 1.12 s
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: Material Translation Only: 0.57 s (51%)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.09.11-09.23.57:821][ 55]LogShaderCompilers: Display: ================================================
+[2026.09.11-09.26.22:075][492]Cmd: DELETE
+[2026.09.11-09.26.22:076][492]Cmd: ACTOR DELETE
+[2026.09.11-09.26.22:170][492]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.09.11-09.26.22:203][492]LogUObjectHash: Compacting FUObjectHashTables data took   0.42ms
+[2026.09.11-09.26.22:209][492]LogEditorActor: Deleted 1 Actors (0.106 secs)
+[2026.09.11-09.26.36:657][307]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Old_Wooden_Barn__House_4_/ruined_house_4/StaticMeshes/ruined_house_4.ruined_house_4
+[2026.09.11-09.26.36:657][307]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Old_Wooden_Barn__House_4_/ruined_house_4/StaticMeshes/ruined_house_4.ruined_house_4
+[2026.09.11-09.26.36:659][307]LogActorFactory: Actor Factory spawned StaticMesh /Game/Fab/Old_Wooden_Barn__House_4_/ruined_house_4/StaticMeshes/ruined_house_4.ruined_house_4 as actor: StaticMeshActor /Temp/Untitled_1.Untitled_1:PersistentLevel.StaticMeshActor_1
+[2026.09.11-09.26.40:477][530]LogUObjectHash: Compacting FUObjectHashTables data took   0.37ms
+[2026.09.11-09.26.40:482][530]LogEditorActor: Deleted 0 Actors (0.043 secs)
+[2026.09.11-09.26.40:486][530]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Old_Wooden_Barn__House_4_/ruined_house_4/StaticMeshes/ruined_house_4.ruined_house_4
+[2026.09.11-09.26.40:487][530]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Old_Wooden_Barn__House_4_/ruined_house_4/StaticMeshes/ruined_house_4.ruined_house_4
+[2026.09.11-09.26.40:488][530]LogActorFactory: Actor Factory spawned StaticMesh /Game/Fab/Old_Wooden_Barn__House_4_/ruined_house_4/StaticMeshes/ruined_house_4.ruined_house_4 as actor: StaticMeshActor /Temp/Untitled_1.Untitled_1:PersistentLevel.StaticMeshActor_UAID_60CF84D2E432AA0003_1505584753
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: ================================================
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Total job queries 4 568, among them cache hits 1 638 (35.86%), DDC hits 1 861 (40.74%), Duplicates 409 (8.95%)
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Tracking 2 521 distinct input hashes that result in 1 671 distinct outputs (66.28%)
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: RAM used: 17,91 MiB of 819,20 MiB budget. Usage: 2.19%
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Shaders Compiled: 660
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Jobs assigned 660, completed 660 (100%)
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Average time worker was idle: 47.57 s
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Time job spent in pending queue: average 2.08 s, longest 13.07 s
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Job execution time: average 1.10 s, max 5.69 s
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Job life time (pending + execution): average 3.19 s, max 13.78
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Shader code size: total 6,877 MiB, numShaders 692, average 10,176 KiB, min 2,105 KiB, max 64,676 KiB
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 121.25 s
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Jobs were issued in 654 batches (only local compilation was used), average 1.01 jobs/batch
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Average processing rate: 5.44 jobs/sec
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Total thread time: 619,337 s
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Total thread preprocess time: 172,17 s
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Percentage time preprocessing: 27.80%
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Effective parallelization: 5.11 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.638500
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.09.11-09.26.57:834][557]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled   15 times, average 2.50 sec, max 4.37 sec, min 0.83 sec)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   17 times, average 2.17 sec, max 5.35 sec, min 1.56 sec)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled   13 times, average 2.02 sec, max 3.37 sec, min 1.66 sec)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled   50 times, average 1.98 sec, max 4.10 sec, min 0.87 sec)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 1.75 sec, max 1.75 sec, min 1.75 sec)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 15.97% of total time (compiled   50 times, average 1.98 sec, max 4.10 sec, min 0.87 sec)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display:                                                 FLumenCardPS - 12.24% of total time (compiled   66 times, average 1.15 sec, max 3.27 sec, min 0.23 sec)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 11.39% of total time (compiled   82 times, average 0.86 sec, max 4.98 sec, min 0.28 sec)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display:                                             FDebugViewModePS - 6.43% of total time (compiled   30 times, average 1.33 sec, max 1.69 sec, min 0.77 sec)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 6.05% of total time (compiled   15 times, average 2.50 sec, max 4.37 sec, min 0.83 sec)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display: === Material stats ===
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display: Materials Translated:    300
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display: Material Total Translate Time: 1.12 s
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display: Material Translation Only: 0.57 s (51%)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.09.11-09.26.57:835][557]LogShaderCompilers: Display: ================================================
+[2026.09.11-09.28.49:684][166]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5528.528320
+[2026.09.11-09.28.49:867][178]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.11-09.28.49:868][178]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5528.693848, Update Interval: 319.450043
+[2026.09.11-09.29.35:999][500]LogUObjectHash: Compacting FUObjectHashTables data took   0.63ms
+[2026.09.11-09.29.36:003][500]LogFileHelpers: Editor autosave (incl. external actors) for '/Temp/Untitled_1' took 0.044
+[2026.09.11-09.29.36:005][500]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_N] ([1] browsable assets)...
+[2026.09.11-09.29.36:011][500]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_N.T_vliucgi_4K_N]
+[2026.09.11-09.29.36:011][500]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_N]
+[2026.09.11-09.29.36:143][500]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_N_Auto3
+[2026.09.11-09.29.36:143][500]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/T_vliucgi_4K_N_Auto3089BF4FE41F8740CD139CDAE65914A64.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_N_Auto3.uasset'
+[2026.09.11-09.29.36:147][500]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_ORM] ([1] browsable assets)...
+[2026.09.11-09.29.36:151][500]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_ORM.T_vliucgi_4K_ORM]
+[2026.09.11-09.29.36:151][500]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_ORM]
+[2026.09.11-09.29.36:604][500]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_ORM_Auto3
+[2026.09.11-09.29.36:604][500]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/T_vliucgi_4K_ORM_Auto3344C9B6A444DB4DA89E80A9DD292CA56.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_ORM_Auto3.uasset'
+[2026.09.11-09.29.36:606][500]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_B] ([1] browsable assets)...
+[2026.09.11-09.29.36:611][500]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_B.T_vliucgi_4K_B]
+[2026.09.11-09.29.36:611][500]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_B]
+[2026.09.11-09.29.36:702][500]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_B_Auto3
+[2026.09.11-09.29.36:702][500]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/T_vliucgi_4K_B_Auto3786C05EB40A2071E2657308A31FADB5C.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_B_Auto3.uasset'
+[2026.09.11-09.29.36:704][500]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_H] ([1] browsable assets)...
+[2026.09.11-09.29.36:707][500]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_H.T_vliucgi_4K_H]
+[2026.09.11-09.29.36:707][500]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_H]
+[2026.09.11-09.29.36:810][500]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_H_Auto3
+[2026.09.11-09.29.36:810][500]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/T_vliucgi_4K_H_Auto3E6053A934765AD115FFE258D9C2F3971.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Megascans/Surfaces/Ground_Roots_vliucgi/High/vliucgi_tier_1/Textures/T_vliucgi_4K_H_Auto3.uasset'
+[2026.09.11-09.29.36:812][500]LogFileHelpers: Auto-saving content packages took 0.810
+[2026.09.11-09.30.58:856][440]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2026.09.11-09.30.58:858][440]LogContentBrowser: Creating deferred item: NewFolder
+[2026.09.11-09.30.58:870][440]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2026.09.11-09.31.03:687][440]LogContentBrowser: Attempting asset rename: NewFolder -> Maps
+[2026.09.11-09.31.03:688][440]LogContentBrowser: End creating deferred item NewFolder
+[2026.09.11-09.31.24:096][440]LogSlate: Window 'Save Level As' being destroyed
+[2026.09.11-09.31.24:130][440]LogModuleManager: InternalLoadLibrary: 'HierarchicalLODUtilities' ('C:/Program Files/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-HierarchicalLODUtilities.dll')
+[2026.09.11-09.31.24:450][440]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Maps/MainMenuMaps] ([1] browsable assets)...
+[2026.09.11-09.31.24:450][440]OBJ SavePackage: Finished generating thumbnails for package [/Game/Maps/MainMenuMaps]
+[2026.09.11-09.31.24:624][440]LogUObjectHash: Compacting FUObjectHashTables data took   0.96ms
+[2026.09.11-09.31.24:655][440]LogSavePackage: Moving output files for package: /Game/Maps/MainMenuMaps
+[2026.09.11-09.31.24:655][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/MainMenuMapsB17A422040CCD30E608E50BF611F5457.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/Maps/MainMenuMaps.umap'
+[2026.09.11-09.31.24:716][440]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.09.11-09.31.25:269][440]LogUObjectHash: Compacting FUObjectHashTables data took   1.28ms
+[2026.09.11-09.31.25:326][440]LogUObjectHash: Compacting FUObjectHashTables data took   1.28ms
+[2026.09.11-09.31.25:362][440]LogUObjectHash: Compacting FUObjectHashTables data took   0.70ms
+[2026.09.11-09.31.25:363][440]LogFileHelpers: Saving Package: /Game/Maps/MainMenuMaps_HLOD0_Instancing
+[2026.09.11-09.31.25:364][440]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Maps/MainMenuMaps_HLOD0_Instancing] ([1] browsable assets)...
+[2026.09.11-09.31.25:364][440]OBJ SavePackage: Finished generating thumbnails for package [/Game/Maps/MainMenuMaps_HLOD0_Instancing]
+[2026.09.11-09.31.25:374][440]LogSavePackage: Moving output files for package: /Game/Maps/MainMenuMaps_HLOD0_Instancing
+[2026.09.11-09.31.25:374][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/MainMenuMaps_HLOD0_InstancingD75CAF3144AD20E14106C9BF48273A43.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/Maps/MainMenuMaps_HLOD0_Instancing.uasset'
+[2026.09.11-09.31.25:376][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/NK/JIHA0D6X8YBXD3V825M4UD
+[2026.09.11-09.31.25:390][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/NK/JIHA0D6X8YBXD3V825M4UD
+[2026.09.11-09.31.25:390][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/JIHA0D6X8YBXD3V825M4UDCD75FE2E491EB49A3ED833836B1F7C45.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/2/NK/JIHA0D6X8YBXD3V825M4UD.uasset'
+[2026.09.11-09.31.25:394][440]LogFileHelpers: Saving Package: /Game/__ExternalObjects__/Maps/MainMenuMaps/0/T9/5Z55IXK3H48UUHCUPGMA8L
+[2026.09.11-09.31.25:404][440]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/Maps/MainMenuMaps/0/T9/5Z55IXK3H48UUHCUPGMA8L
+[2026.09.11-09.31.25:404][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/5Z55IXK3H48UUHCUPGMA8L9904C79543C37024E0C7239DD33BAC0B.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalObjects__/Maps/MainMenuMaps/0/T9/5Z55IXK3H48UUHCUPGMA8L.uasset'
+[2026.09.11-09.31.25:407][440]LogFileHelpers: Saving Package: /Game/__ExternalObjects__/Maps/MainMenuMaps/3/GK/DZYTD3NEEGMQF81ZCT9LP1
+[2026.09.11-09.31.25:416][440]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/Maps/MainMenuMaps/3/GK/DZYTD3NEEGMQF81ZCT9LP1
+[2026.09.11-09.31.25:416][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/DZYTD3NEEGMQF81ZCT9LP18E10AE25418F90027026F596E691D86B.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalObjects__/Maps/MainMenuMaps/3/GK/DZYTD3NEEGMQF81ZCT9LP1.uasset'
+[2026.09.11-09.31.25:420][440]LogFileHelpers: Saving Package: /Game/__ExternalObjects__/Maps/MainMenuMaps/8/OM/QC9OVU9X9ZSM2NEP61HETJ
+[2026.09.11-09.31.25:428][440]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/Maps/MainMenuMaps/8/OM/QC9OVU9X9ZSM2NEP61HETJ
+[2026.09.11-09.31.25:428][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/QC9OVU9X9ZSM2NEP61HETJ2B03F49F43BB1BB1889E36A6A07580BC.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalObjects__/Maps/MainMenuMaps/8/OM/QC9OVU9X9ZSM2NEP61HETJ.uasset'
+[2026.09.11-09.31.25:432][440]LogFileHelpers: Saving Package: /Game/__ExternalObjects__/Maps/MainMenuMaps/5/MZ/SZ2KLPUKR55PT0Z3M2T4OT
+[2026.09.11-09.31.25:440][440]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/Maps/MainMenuMaps/5/MZ/SZ2KLPUKR55PT0Z3M2T4OT
+[2026.09.11-09.31.25:440][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SZ2KLPUKR55PT0Z3M2T4OTAF3BBE36478A816CCAD0C6AA033C22BA.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalObjects__/Maps/MainMenuMaps/5/MZ/SZ2KLPUKR55PT0Z3M2T4OT.uasset'
+[2026.09.11-09.31.25:442][440]LogFileHelpers: Saving Package: /Game/__ExternalObjects__/Maps/MainMenuMaps/3/MK/BR01XE4QTZ5TS6719PY16X
+[2026.09.11-09.31.25:451][440]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/Maps/MainMenuMaps/3/MK/BR01XE4QTZ5TS6719PY16X
+[2026.09.11-09.31.25:451][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/BR01XE4QTZ5TS6719PY16X041A58584E96210678857F8E898C9403.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalObjects__/Maps/MainMenuMaps/3/MK/BR01XE4QTZ5TS6719PY16X.uasset'
+[2026.09.11-09.31.25:452][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/6I/8QZW0PB9CX17VYQN8RXJXF
+[2026.09.11-09.31.25:557][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/6I/8QZW0PB9CX17VYQN8RXJXF
+[2026.09.11-09.31.25:557][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/8QZW0PB9CX17VYQN8RXJXFE45E058145C86ADC77505381437187A4.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/B/6I/8QZW0PB9CX17VYQN8RXJXF.uasset'
+[2026.09.11-09.31.25:560][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/0/YO/V5QRQ91DQR3ZO3ACT81ZER
+[2026.09.11-09.31.25:573][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/0/YO/V5QRQ91DQR3ZO3ACT81ZER
+[2026.09.11-09.31.25:573][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/V5QRQ91DQR3ZO3ACT81ZER6E245CD748F89198A473DEA886806C62.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/0/YO/V5QRQ91DQR3ZO3ACT81ZER.uasset'
+[2026.09.11-09.31.25:575][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/F/5C/N5TGJH6SYH8H44Q5AGLQD6
+[2026.09.11-09.31.25:587][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/F/5C/N5TGJH6SYH8H44Q5AGLQD6
+[2026.09.11-09.31.25:587][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/N5TGJH6SYH8H44Q5AGLQD670ABBEDD4938DE958C1066856D571717.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/F/5C/N5TGJH6SYH8H44Q5AGLQD6.uasset'
+[2026.09.11-09.31.25:589][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/7/2Z/6OSCAP22EI320N80ZLEJ8J
+[2026.09.11-09.31.25:600][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/7/2Z/6OSCAP22EI320N80ZLEJ8J
+[2026.09.11-09.31.25:600][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/6OSCAP22EI320N80ZLEJ8JA2843A754564D41B1D15CBA0204AEDE7.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/7/2Z/6OSCAP22EI320N80ZLEJ8J.uasset'
+[2026.09.11-09.31.25:602][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/C/JE/7SFJYNECUTTRT83BUM1QX1
+[2026.09.11-09.31.25:612][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/C/JE/7SFJYNECUTTRT83BUM1QX1
+[2026.09.11-09.31.25:612][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/7SFJYNECUTTRT83BUM1QX15055E43E44BF7235C9B4EFA2D9629B7C.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/C/JE/7SFJYNECUTTRT83BUM1QX1.uasset'
+[2026.09.11-09.31.25:614][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/B0/SR9HVDLF7SWTEKPBWSGPUS
+[2026.09.11-09.31.25:624][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/B0/SR9HVDLF7SWTEKPBWSGPUS
+[2026.09.11-09.31.25:624][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SR9HVDLF7SWTEKPBWSGPUSDEAD63A84A201D2CF1E19D80030EDC03.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/D/B0/SR9HVDLF7SWTEKPBWSGPUS.uasset'
+[2026.09.11-09.31.25:627][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/55/FPTIY9STDBR7VPB6FYHKD5
+[2026.09.11-09.31.25:636][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/55/FPTIY9STDBR7VPB6FYHKD5
+[2026.09.11-09.31.25:636][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/FPTIY9STDBR7VPB6FYHKD515070AF34831D6F0AE5C079C97317909.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/3/55/FPTIY9STDBR7VPB6FYHKD5.uasset'
+[2026.09.11-09.31.25:638][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/E0/V9Y62Z2ZIKV2KC5OMWQ16X
+[2026.09.11-09.31.25:667][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/E0/V9Y62Z2ZIKV2KC5OMWQ16X
+[2026.09.11-09.31.25:667][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/V9Y62Z2ZIKV2KC5OMWQ16X02DC5F964635522516243AB9D87AC9EE.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/1/E0/V9Y62Z2ZIKV2KC5OMWQ16X.uasset'
+[2026.09.11-09.31.25:669][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/JA/YHCX6GPZ4N4WC4D40KSZ3B
+[2026.09.11-09.31.25:692][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/JA/YHCX6GPZ4N4WC4D40KSZ3B
+[2026.09.11-09.31.25:692][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/YHCX6GPZ4N4WC4D40KSZ3B75E1680D4C5CA00C3986B0ABA4CB2411.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/3/JA/YHCX6GPZ4N4WC4D40KSZ3B.uasset'
+[2026.09.11-09.31.25:693][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/AF/27075U7IFU51E68XAVW6ZX
+[2026.09.11-09.31.25:720][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/AF/27075U7IFU51E68XAVW6ZX
+[2026.09.11-09.31.25:721][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/27075U7IFU51E68XAVW6ZX7F87B9A2472DA6671C4EF788349DE2A1.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/2/AF/27075U7IFU51E68XAVW6ZX.uasset'
+[2026.09.11-09.31.25:725][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/0/EI/Z8KCW9TLZ9YC661C6WF5P4
+[2026.09.11-09.31.25:749][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/0/EI/Z8KCW9TLZ9YC661C6WF5P4
+[2026.09.11-09.31.25:749][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Z8KCW9TLZ9YC661C6WF5P47B296A2C4B44A85EFEF8EA8EC3E45403.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/0/EI/Z8KCW9TLZ9YC661C6WF5P4.uasset'
+[2026.09.11-09.31.25:752][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/8/CZ/VHJD05POL02GXNS49N6ON1
+[2026.09.11-09.31.25:780][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/8/CZ/VHJD05POL02GXNS49N6ON1
+[2026.09.11-09.31.25:780][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/VHJD05POL02GXNS49N6ON129F0B2ED45559298B1B541B2B3301DF1.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/8/CZ/VHJD05POL02GXNS49N6ON1.uasset'
+[2026.09.11-09.31.25:782][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/9/C8/L3Z7XYVKN8THHX6ISOLF6P
+[2026.09.11-09.31.25:809][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/9/C8/L3Z7XYVKN8THHX6ISOLF6P
+[2026.09.11-09.31.25:810][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/L3Z7XYVKN8THHX6ISOLF6P0A6D53174647AEB46E646C84D01B97BD.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/9/C8/L3Z7XYVKN8THHX6ISOLF6P.uasset'
+[2026.09.11-09.31.25:812][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/F8/DHMF7SO1M2MY7BDSARAT7S
+[2026.09.11-09.31.25:839][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/F8/DHMF7SO1M2MY7BDSARAT7S
+[2026.09.11-09.31.25:840][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/DHMF7SO1M2MY7BDSARAT7S2E04F8CD4DE6D76F6C60CDB1387E8023.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/B/F8/DHMF7SO1M2MY7BDSARAT7S.uasset'
+[2026.09.11-09.31.25:842][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/A/34/MLZR5UNXS5G4HUJFEDOUHN
+[2026.09.11-09.31.25:868][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/A/34/MLZR5UNXS5G4HUJFEDOUHN
+[2026.09.11-09.31.25:868][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/MLZR5UNXS5G4HUJFEDOUHN81417C0A42C36B8AC544058763813A5F.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/A/34/MLZR5UNXS5G4HUJFEDOUHN.uasset'
+[2026.09.11-09.31.25:870][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/8/I9/EA6H26IB8MQPCNHGTFV0R8
+[2026.09.11-09.31.25:894][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/8/I9/EA6H26IB8MQPCNHGTFV0R8
+[2026.09.11-09.31.25:894][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EA6H26IB8MQPCNHGTFV0R8411273E041E51E5F06C87F891DB94F09.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/8/I9/EA6H26IB8MQPCNHGTFV0R8.uasset'
+[2026.09.11-09.31.25:897][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/9/SH/H328VALVDWR77VR9O0R8RE
+[2026.09.11-09.31.25:921][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/9/SH/H328VALVDWR77VR9O0R8RE
+[2026.09.11-09.31.25:921][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/H328VALVDWR77VR9O0R8REF2A1AEA441C1F41622E5CF99370E8DCD.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/9/SH/H328VALVDWR77VR9O0R8RE.uasset'
+[2026.09.11-09.31.25:925][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/NB/2ZUGBACU4UJUI7527H5W76
+[2026.09.11-09.31.25:949][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/NB/2ZUGBACU4UJUI7527H5W76
+[2026.09.11-09.31.25:950][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/2ZUGBACU4UJUI7527H5W76BCF6221F4250447723652E8961A863FC.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/B/NB/2ZUGBACU4UJUI7527H5W76.uasset'
+[2026.09.11-09.31.25:952][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/QA/9IWWJOG853SUPHALBFJGNW
+[2026.09.11-09.31.25:977][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/QA/9IWWJOG853SUPHALBFJGNW
+[2026.09.11-09.31.25:977][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/9IWWJOG853SUPHALBFJGNW2CC06491435A37308C68019FFA2F3904.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/2/QA/9IWWJOG853SUPHALBFJGNW.uasset'
+[2026.09.11-09.31.25:979][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/8/QX/VDO52YDPSSDNACJPYJHFQC
+[2026.09.11-09.31.26:006][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/8/QX/VDO52YDPSSDNACJPYJHFQC
+[2026.09.11-09.31.26:006][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/VDO52YDPSSDNACJPYJHFQCA68036CD4F6CAD26F706D38FBF0A9CA3.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/8/QX/VDO52YDPSSDNACJPYJHFQC.uasset'
+[2026.09.11-09.31.26:008][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/R2/Y1YP5HDUFJBTP9E4THTQ74
+[2026.09.11-09.31.26:032][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/R2/Y1YP5HDUFJBTP9E4THTQ74
+[2026.09.11-09.31.26:032][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Y1YP5HDUFJBTP9E4THTQ745E711AD041F76273D89FFD89488C27AD.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/D/R2/Y1YP5HDUFJBTP9E4THTQ74.uasset'
+[2026.09.11-09.31.26:034][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/A8/3AW59E5TPYQ4J1HLF4KXRX
+[2026.09.11-09.31.26:057][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/A8/3AW59E5TPYQ4J1HLF4KXRX
+[2026.09.11-09.31.26:057][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/3AW59E5TPYQ4J1HLF4KXRX34D6736742943EFFEC4CFC9F22BB8378.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/5/A8/3AW59E5TPYQ4J1HLF4KXRX.uasset'
+[2026.09.11-09.31.26:059][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/E3/ZXFZ00ZLP007KFM494OUBD
+[2026.09.11-09.31.26:082][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/E3/ZXFZ00ZLP007KFM494OUBD
+[2026.09.11-09.31.26:082][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/ZXFZ00ZLP007KFM494OUBDF01E9C27490E1057753FF3B315589763.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/3/E3/ZXFZ00ZLP007KFM494OUBD.uasset'
+[2026.09.11-09.31.26:085][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/SI/SQ41HG6DC0J6J6GTD7I8JF
+[2026.09.11-09.31.26:108][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/SI/SQ41HG6DC0J6J6GTD7I8JF
+[2026.09.11-09.31.26:108][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SQ41HG6DC0J6J6GTD7I8JF36D844054710AB5EC76DFDA88E85290D.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/E/SI/SQ41HG6DC0J6J6GTD7I8JF.uasset'
+[2026.09.11-09.31.26:110][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/Y8/RR3QAKM9HSHN3K8AKO4OHJ
+[2026.09.11-09.31.26:137][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/Y8/RR3QAKM9HSHN3K8AKO4OHJ
+[2026.09.11-09.31.26:137][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/RR3QAKM9HSHN3K8AKO4OHJDF0C02C141921A751686318AAE16D2D5.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/D/Y8/RR3QAKM9HSHN3K8AKO4OHJ.uasset'
+[2026.09.11-09.31.26:139][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/6/T3/7PH0FA7BH9XZ1K4CP1APMS
+[2026.09.11-09.31.26:164][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/6/T3/7PH0FA7BH9XZ1K4CP1APMS
+[2026.09.11-09.31.26:165][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/7PH0FA7BH9XZ1K4CP1APMS308636C84794D26A3322BCBFCCF38512.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/6/T3/7PH0FA7BH9XZ1K4CP1APMS.uasset'
+[2026.09.11-09.31.26:167][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/C8/F6HAZWGTVFD9HW8YGCZYHW
+[2026.09.11-09.31.26:193][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/C8/F6HAZWGTVFD9HW8YGCZYHW
+[2026.09.11-09.31.26:193][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/F6HAZWGTVFD9HW8YGCZYHW8E368FC74FCA49AFD74AE5B00E93F4F0.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/5/C8/F6HAZWGTVFD9HW8YGCZYHW.uasset'
+[2026.09.11-09.31.26:195][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/6R/HU221ROIQW4H83RFZ80EDY
+[2026.09.11-09.31.26:219][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/6R/HU221ROIQW4H83RFZ80EDY
+[2026.09.11-09.31.26:219][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/HU221ROIQW4H83RFZ80EDY9E088DC349B20B88F48024AAAC8E6FCF.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/E/6R/HU221ROIQW4H83RFZ80EDY.uasset'
+[2026.09.11-09.31.26:222][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/0/QQ/K5Q9ZKL95ZDQC194LRT5KG
+[2026.09.11-09.31.26:248][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/0/QQ/K5Q9ZKL95ZDQC194LRT5KG
+[2026.09.11-09.31.26:248][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/K5Q9ZKL95ZDQC194LRT5KG8F18EE994B0A9687A6137D8FBEA0CA4A.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/0/QQ/K5Q9ZKL95ZDQC194LRT5KG.uasset'
+[2026.09.11-09.31.26:250][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/A/MZ/UPQZCBFGW7D0FW18LLCPV0
+[2026.09.11-09.31.26:275][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/A/MZ/UPQZCBFGW7D0FW18LLCPV0
+[2026.09.11-09.31.26:275][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/UPQZCBFGW7D0FW18LLCPV0363F377544FB9CA84532C1A5EF322ACF.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/A/MZ/UPQZCBFGW7D0FW18LLCPV0.uasset'
+[2026.09.11-09.31.26:277][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/8/78/SAK267GKDPPXW3G0LDJ3ZB
+[2026.09.11-09.31.26:300][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/8/78/SAK267GKDPPXW3G0LDJ3ZB
+[2026.09.11-09.31.26:300][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SAK267GKDPPXW3G0LDJ3ZB91704CFD4C48461E72CC799E84C03133.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/8/78/SAK267GKDPPXW3G0LDJ3ZB.uasset'
+[2026.09.11-09.31.26:302][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/D1/0BHWYNIOQNB0E9WBTM5AGK
+[2026.09.11-09.31.26:329][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/D1/0BHWYNIOQNB0E9WBTM5AGK
+[2026.09.11-09.31.26:329][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/0BHWYNIOQNB0E9WBTM5AGK0D18EB3D443BAD5252A3DCB1D54EE750.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/1/D1/0BHWYNIOQNB0E9WBTM5AGK.uasset'
+[2026.09.11-09.31.26:331][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/9/7G/SW7VXLE06KLJSTOYH25ZZD
+[2026.09.11-09.31.26:355][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/9/7G/SW7VXLE06KLJSTOYH25ZZD
+[2026.09.11-09.31.26:355][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SW7VXLE06KLJSTOYH25ZZDF89C473B4199A8FDD251968AAD340CC8.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/9/7G/SW7VXLE06KLJSTOYH25ZZD.uasset'
+[2026.09.11-09.31.26:357][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/4/B9/5WPL6TBMEOK21SE3PAES0M
+[2026.09.11-09.31.26:380][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/4/B9/5WPL6TBMEOK21SE3PAES0M
+[2026.09.11-09.31.26:380][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/5WPL6TBMEOK21SE3PAES0MC215CAC64BA0B47693042F9AE50D9394.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/4/B9/5WPL6TBMEOK21SE3PAES0M.uasset'
+[2026.09.11-09.31.26:382][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/B0/PC68EZFQHABIGISXN3B9M9
+[2026.09.11-09.31.26:404][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/B0/PC68EZFQHABIGISXN3B9M9
+[2026.09.11-09.31.26:404][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/PC68EZFQHABIGISXN3B9M915E386604C54B17C024038834BE57ACE.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/D/B0/PC68EZFQHABIGISXN3B9M9.uasset'
+[2026.09.11-09.31.26:407][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/UW/0X0CHRFNAFO3U6XY0ND7FI
+[2026.09.11-09.31.26:432][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/UW/0X0CHRFNAFO3U6XY0ND7FI
+[2026.09.11-09.31.26:432][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/0X0CHRFNAFO3U6XY0ND7FI43F7B3D44E00BE063DF988B40A733204.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/D/UW/0X0CHRFNAFO3U6XY0ND7FI.uasset'
+[2026.09.11-09.31.26:434][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/5U/Q2IQXYMLNAO11H1QXAQVBK
+[2026.09.11-09.31.26:460][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/5U/Q2IQXYMLNAO11H1QXAQVBK
+[2026.09.11-09.31.26:460][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Q2IQXYMLNAO11H1QXAQVBK26A614194AB10F3A7B6948BC2441202E.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/1/5U/Q2IQXYMLNAO11H1QXAQVBK.uasset'
+[2026.09.11-09.31.26:461][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/CJ/FG88IKSJDTGCZ4PL4DT3LD
+[2026.09.11-09.31.26:485][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/CJ/FG88IKSJDTGCZ4PL4DT3LD
+[2026.09.11-09.31.26:485][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/FG88IKSJDTGCZ4PL4DT3LDEE7988574903B9FDA1FA6AAE3E13EA72.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/2/CJ/FG88IKSJDTGCZ4PL4DT3LD.uasset'
+[2026.09.11-09.31.26:488][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/4/Q9/JNWEKFRLZIEX3K9VM86NZC
+[2026.09.11-09.31.26:513][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/4/Q9/JNWEKFRLZIEX3K9VM86NZC
+[2026.09.11-09.31.26:513][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/JNWEKFRLZIEX3K9VM86NZC8F89175C4B6E37DD622BF0BBEF2034F2.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/4/Q9/JNWEKFRLZIEX3K9VM86NZC.uasset'
+[2026.09.11-09.31.26:515][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/4Z/HU1EBGGZOLD6LOWA8GYTN8
+[2026.09.11-09.31.26:540][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/4Z/HU1EBGGZOLD6LOWA8GYTN8
+[2026.09.11-09.31.26:540][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/HU1EBGGZOLD6LOWA8GYTN8D5B0075E4BD8451A66C8B1A1B1E567F2.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/5/4Z/HU1EBGGZOLD6LOWA8GYTN8.uasset'
+[2026.09.11-09.31.26:542][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/8/RO/V06JMRGFNMVW9837960KIM
+[2026.09.11-09.31.26:565][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/8/RO/V06JMRGFNMVW9837960KIM
+[2026.09.11-09.31.26:565][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/V06JMRGFNMVW9837960KIM4A7F558F42226E02144C31A9A86A64F7.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/8/RO/V06JMRGFNMVW9837960KIM.uasset'
+[2026.09.11-09.31.26:567][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/0/2Q/FHZ5668KUV1XKOEO6TGB6V
+[2026.09.11-09.31.26:593][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/0/2Q/FHZ5668KUV1XKOEO6TGB6V
+[2026.09.11-09.31.26:593][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/FHZ5668KUV1XKOEO6TGB6V82615CC14E68EF6696142597861D6396.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/0/2Q/FHZ5668KUV1XKOEO6TGB6V.uasset'
+[2026.09.11-09.31.26:596][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/S1/TYYTTRUT8T7D8OHA1EDJ0E
+[2026.09.11-09.31.26:622][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/S1/TYYTTRUT8T7D8OHA1EDJ0E
+[2026.09.11-09.31.26:622][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/TYYTTRUT8T7D8OHA1EDJ0E23E32578413E941029B889952868752D.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/2/S1/TYYTTRUT8T7D8OHA1EDJ0E.uasset'
+[2026.09.11-09.31.26:625][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/6/SZ/O93S309AT6UQOALHY8VKR9
+[2026.09.11-09.31.26:649][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/6/SZ/O93S309AT6UQOALHY8VKR9
+[2026.09.11-09.31.26:649][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/O93S309AT6UQOALHY8VKR9C1E688C04E58E92DF49E169D5F5FC8AB.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/6/SZ/O93S309AT6UQOALHY8VKR9.uasset'
+[2026.09.11-09.31.26:651][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/PM/DIG456G7XIEOXB1Y1SU6CN
+[2026.09.11-09.31.26:678][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/PM/DIG456G7XIEOXB1Y1SU6CN
+[2026.09.11-09.31.26:678][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/DIG456G7XIEOXB1Y1SU6CN7165530F443DF939A4B815A85234D509.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/E/PM/DIG456G7XIEOXB1Y1SU6CN.uasset'
+[2026.09.11-09.31.26:679][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/4M/URM081DS3E1SJOY2TNPKND
+[2026.09.11-09.31.26:705][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/4M/URM081DS3E1SJOY2TNPKND
+[2026.09.11-09.31.26:705][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/URM081DS3E1SJOY2TNPKND72B130E14945B1AEBE870F8EAAEAF826.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/B/4M/URM081DS3E1SJOY2TNPKND.uasset'
+[2026.09.11-09.31.26:708][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/C/LA/UUHXHL3E61AGRM0JZBQE1X
+[2026.09.11-09.31.26:732][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/C/LA/UUHXHL3E61AGRM0JZBQE1X
+[2026.09.11-09.31.26:733][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/UUHXHL3E61AGRM0JZBQE1XCF018AB44E8CD5D84FFBFA9C927F2538.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/C/LA/UUHXHL3E61AGRM0JZBQE1X.uasset'
+[2026.09.11-09.31.26:736][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/KZ/UF9FBOULXFNOCX50KYVS1D
+[2026.09.11-09.31.26:765][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/KZ/UF9FBOULXFNOCX50KYVS1D
+[2026.09.11-09.31.26:765][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/UF9FBOULXFNOCX50KYVS1D5D030E89467537FCC0F135BD610CC8DB.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/3/KZ/UF9FBOULXFNOCX50KYVS1D.uasset'
+[2026.09.11-09.31.26:768][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/7/T1/S44P2AQP860DI7YARDEYDM
+[2026.09.11-09.31.26:791][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/7/T1/S44P2AQP860DI7YARDEYDM
+[2026.09.11-09.31.26:791][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/S44P2AQP860DI7YARDEYDMC6C916C5456ED34FB0631EB4BA001397.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/7/T1/S44P2AQP860DI7YARDEYDM.uasset'
+[2026.09.11-09.31.26:793][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/F/42/O3LG8USQ0TD211PW967OBV
+[2026.09.11-09.31.26:818][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/F/42/O3LG8USQ0TD211PW967OBV
+[2026.09.11-09.31.26:818][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/O3LG8USQ0TD211PW967OBVF150D76147E1D3BB00689E87EA1C0BB5.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/F/42/O3LG8USQ0TD211PW967OBV.uasset'
+[2026.09.11-09.31.26:821][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/03/60MK9R2S5KWOZ2XRITOMKQ
+[2026.09.11-09.31.26:846][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/03/60MK9R2S5KWOZ2XRITOMKQ
+[2026.09.11-09.31.26:846][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/60MK9R2S5KWOZ2XRITOMKQEC5EFF414AEC51D79E32A99AC3A50A03.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/D/03/60MK9R2S5KWOZ2XRITOMKQ.uasset'
+[2026.09.11-09.31.26:848][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/MU/2SVDJXC22OE18HJ4SBHXI5
+[2026.09.11-09.31.26:870][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/MU/2SVDJXC22OE18HJ4SBHXI5
+[2026.09.11-09.31.26:870][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/2SVDJXC22OE18HJ4SBHXI584BFCB6446A4164F2DE266B7531E7279.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/5/MU/2SVDJXC22OE18HJ4SBHXI5.uasset'
+[2026.09.11-09.31.26:873][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/QQ/JK4NAD01XY8HHESG0ZAP0H
+[2026.09.11-09.31.26:896][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/QQ/JK4NAD01XY8HHESG0ZAP0H
+[2026.09.11-09.31.26:896][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/JK4NAD01XY8HHESG0ZAP0H1CB31CD34C148A9CD10E11A9B5D9D0E1.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/E/QQ/JK4NAD01XY8HHESG0ZAP0H.uasset'
+[2026.09.11-09.31.26:897][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/C/86/SUD5Z9YCM4X2AMAOBT8W6H
+[2026.09.11-09.31.26:922][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/C/86/SUD5Z9YCM4X2AMAOBT8W6H
+[2026.09.11-09.31.26:922][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SUD5Z9YCM4X2AMAOBT8W6H04732275454EF4F7E9437E8A348087FB.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/C/86/SUD5Z9YCM4X2AMAOBT8W6H.uasset'
+[2026.09.11-09.31.26:924][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/QE/2DMEQ8UG4V2XCQR8O7JU1G
+[2026.09.11-09.31.26:946][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/QE/2DMEQ8UG4V2XCQR8O7JU1G
+[2026.09.11-09.31.26:946][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/2DMEQ8UG4V2XCQR8O7JU1G7B3EACBF42BBCBAC8B9AE19679A60E8C.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/B/QE/2DMEQ8UG4V2XCQR8O7JU1G.uasset'
+[2026.09.11-09.31.26:950][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/L3/109GT858ZD0TDACWTG7YWI
+[2026.09.11-09.31.26:973][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/L3/109GT858ZD0TDACWTG7YWI
+[2026.09.11-09.31.26:973][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/109GT858ZD0TDACWTG7YWI8806886941C7FBF056CC3C98E450E3B8.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/3/L3/109GT858ZD0TDACWTG7YWI.uasset'
+[2026.09.11-09.31.26:974][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/RC/IAIGD3H7O3BJJJW3H4WN6X
+[2026.09.11-09.31.26:998][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/RC/IAIGD3H7O3BJJJW3H4WN6X
+[2026.09.11-09.31.26:998][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/IAIGD3H7O3BJJJW3H4WN6X267EED904D6FCCA13EF30F8B59684610.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/2/RC/IAIGD3H7O3BJJJW3H4WN6X.uasset'
+[2026.09.11-09.31.27:000][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/AM/3DK9GV0AQXC62O83ZCJI8T
+[2026.09.11-09.31.27:025][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/AM/3DK9GV0AQXC62O83ZCJI8T
+[2026.09.11-09.31.27:025][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/3DK9GV0AQXC62O83ZCJI8T3025BE9E4402619874D3D69169994D57.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/5/AM/3DK9GV0AQXC62O83ZCJI8T.uasset'
+[2026.09.11-09.31.27:027][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/JL/6IWXFDSWKJZZZV9NWG5HJ0
+[2026.09.11-09.31.27:052][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/JL/6IWXFDSWKJZZZV9NWG5HJ0
+[2026.09.11-09.31.27:052][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/6IWXFDSWKJZZZV9NWG5HJ0E116377F491EF75BD498B09ABCCCF3F2.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/2/JL/6IWXFDSWKJZZZV9NWG5HJ0.uasset'
+[2026.09.11-09.31.27:054][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/R8/T8ANYMANB26OCNBIRJFGT8
+[2026.09.11-09.31.27:076][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/R8/T8ANYMANB26OCNBIRJFGT8
+[2026.09.11-09.31.27:076][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/T8ANYMANB26OCNBIRJFGT81CFB3B974A5F71F4EDC477876785F747.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/5/R8/T8ANYMANB26OCNBIRJFGT8.uasset'
+[2026.09.11-09.31.27:078][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/4F/8HC2WXNRRGL8ZTWMK3EXMS
+[2026.09.11-09.31.27:099][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/4F/8HC2WXNRRGL8ZTWMK3EXMS
+[2026.09.11-09.31.27:099][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/8HC2WXNRRGL8ZTWMK3EXMSA7D709804BB48FECC3D127BB5E86CF86.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/1/4F/8HC2WXNRRGL8ZTWMK3EXMS.uasset'
+[2026.09.11-09.31.27:101][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/6T/RDQ14Y2N2NX3OIEORVEHDQ
+[2026.09.11-09.31.27:127][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/6T/RDQ14Y2N2NX3OIEORVEHDQ
+[2026.09.11-09.31.27:127][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/RDQ14Y2N2NX3OIEORVEHDQ98CC52C84B275348B316E983082270E7.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/D/6T/RDQ14Y2N2NX3OIEORVEHDQ.uasset'
+[2026.09.11-09.31.27:129][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/7/5S/0EGGWE1NCC8HBO0E6DJCC4
+[2026.09.11-09.31.27:158][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/7/5S/0EGGWE1NCC8HBO0E6DJCC4
+[2026.09.11-09.31.27:158][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/0EGGWE1NCC8HBO0E6DJCC4DFC9B071445D36B2718B42BACB0B0295.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/7/5S/0EGGWE1NCC8HBO0E6DJCC4.uasset'
+[2026.09.11-09.31.27:161][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/25/95S9APRQ1BK11RRSYWKS8M
+[2026.09.11-09.31.27:190][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/25/95S9APRQ1BK11RRSYWKS8M
+[2026.09.11-09.31.27:190][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/95S9APRQ1BK11RRSYWKS8M562F717044BB792F65112F8D913081C3.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/B/25/95S9APRQ1BK11RRSYWKS8M.uasset'
+[2026.09.11-09.31.27:194][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/8B/RPRWPKQUSLR1542A6L1JWL
+[2026.09.11-09.31.27:219][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/8B/RPRWPKQUSLR1542A6L1JWL
+[2026.09.11-09.31.27:219][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/RPRWPKQUSLR1542A6L1JWL12131F754C0FD5FE2D4D9CB94D23FE9F.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/5/8B/RPRWPKQUSLR1542A6L1JWL.uasset'
+[2026.09.11-09.31.27:221][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/4/HP/HXU2P0G05TOPCFJT6DIEIL
+[2026.09.11-09.31.27:248][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/4/HP/HXU2P0G05TOPCFJT6DIEIL
+[2026.09.11-09.31.27:248][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/HXU2P0G05TOPCFJT6DIEILB962E3BD4A0EA6BBE75B9C95EB338E49.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/4/HP/HXU2P0G05TOPCFJT6DIEIL.uasset'
+[2026.09.11-09.31.27:252][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/HL/PL9T91YG8ICADADZHY3CY1
+[2026.09.11-09.31.27:276][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/HL/PL9T91YG8ICADADZHY3CY1
+[2026.09.11-09.31.27:276][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/PL9T91YG8ICADADZHY3CY15C0084AD42518935A40DBDAA214276A0.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/B/HL/PL9T91YG8ICADADZHY3CY1.uasset'
+[2026.09.11-09.31.27:277][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/KN/LKNF7V827Q7PAMS5MLC1N5
+[2026.09.11-09.31.27:302][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/KN/LKNF7V827Q7PAMS5MLC1N5
+[2026.09.11-09.31.27:302][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/LKNF7V827Q7PAMS5MLC1N5FB91384E461DB86B6818048BA809C6D2.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/5/KN/LKNF7V827Q7PAMS5MLC1N5.uasset'
+[2026.09.11-09.31.27:305][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/WG/DNPHR7SMCLCZ9WF5T6DI1E
+[2026.09.11-09.31.27:329][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/WG/DNPHR7SMCLCZ9WF5T6DI1E
+[2026.09.11-09.31.27:329][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/DNPHR7SMCLCZ9WF5T6DI1EEDE4F32F45A197A563FD95B6507B516B.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/E/WG/DNPHR7SMCLCZ9WF5T6DI1E.uasset'
+[2026.09.11-09.31.27:331][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/8/OO/WO5PYGCAEFWP58LZVN8ATI
+[2026.09.11-09.31.27:357][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/8/OO/WO5PYGCAEFWP58LZVN8ATI
+[2026.09.11-09.31.27:357][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/WO5PYGCAEFWP58LZVN8ATI16094D4E410C737CD4C137B327A3D3A5.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/8/OO/WO5PYGCAEFWP58LZVN8ATI.uasset'
+[2026.09.11-09.31.27:358][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/C/4D/0DPID1EQGCTB8OEH3G50HG
+[2026.09.11-09.31.27:382][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/C/4D/0DPID1EQGCTB8OEH3G50HG
+[2026.09.11-09.31.27:382][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/0DPID1EQGCTB8OEH3G50HG6020026E488FB1BFB59A1E8DB07ED0B7.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/C/4D/0DPID1EQGCTB8OEH3G50HG.uasset'
+[2026.09.11-09.31.27:384][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/IT/2G771QNPRFNYL7OCCUQ4KI
+[2026.09.11-09.31.27:440][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/IT/2G771QNPRFNYL7OCCUQ4KI
+[2026.09.11-09.31.27:440][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/2G771QNPRFNYL7OCCUQ4KI8FF375B547F6F4F3AE26AF852C9752C0.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/1/IT/2G771QNPRFNYL7OCCUQ4KI.uasset'
+[2026.09.11-09.31.27:444][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/0/2S/2S20VOOVALF46IIREHYFWO
+[2026.09.11-09.31.27:481][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/0/2S/2S20VOOVALF46IIREHYFWO
+[2026.09.11-09.31.27:481][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/2S20VOOVALF46IIREHYFWO9A6F5BF240E77D68C2E92FBB3884BD6B.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/0/2S/2S20VOOVALF46IIREHYFWO.uasset'
+[2026.09.11-09.31.27:484][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/M9/L027MY360X0JM76NTCZHX2
+[2026.09.11-09.31.27:510][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/M9/L027MY360X0JM76NTCZHX2
+[2026.09.11-09.31.27:510][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/L027MY360X0JM76NTCZHX29A0FB0C7428AAC15C96009A452F11DAE.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/2/M9/L027MY360X0JM76NTCZHX2.uasset'
+[2026.09.11-09.31.27:513][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/KN/SF0PM9QEY4U80TQBUQ7MYS
+[2026.09.11-09.31.27:540][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/KN/SF0PM9QEY4U80TQBUQ7MYS
+[2026.09.11-09.31.27:540][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SF0PM9QEY4U80TQBUQ7MYSFCDC69D0444377E9E5030ABBA3103A30.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/B/KN/SF0PM9QEY4U80TQBUQ7MYS.uasset'
+[2026.09.11-09.31.27:543][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/80/1URMKNCGC8TAIMTBXVZDXE
+[2026.09.11-09.31.27:572][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/80/1URMKNCGC8TAIMTBXVZDXE
+[2026.09.11-09.31.27:573][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/1URMKNCGC8TAIMTBXVZDXE9E2F6D734271C502BB84EEB95495D8B4.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/5/80/1URMKNCGC8TAIMTBXVZDXE.uasset'
+[2026.09.11-09.31.27:576][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/RA/W5VKG74U22CP1IY83GEO5B
+[2026.09.11-09.31.27:600][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/RA/W5VKG74U22CP1IY83GEO5B
+[2026.09.11-09.31.27:601][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/W5VKG74U22CP1IY83GEO5BD92FEF8E4D70EAB94DCE979EB4346005.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/E/RA/W5VKG74U22CP1IY83GEO5B.uasset'
+[2026.09.11-09.31.27:603][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/97/IKYPZE42M0W3VS1K7UQQ42
+[2026.09.11-09.31.27:627][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/97/IKYPZE42M0W3VS1K7UQQ42
+[2026.09.11-09.31.27:627][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/IKYPZE42M0W3VS1K7UQQ42F6B10FF84F2A77F188EE88A4279A0E44.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/D/97/IKYPZE42M0W3VS1K7UQQ42.uasset'
+[2026.09.11-09.31.27:629][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/9/Y8/UB17BIXA2SUYDVWVQDRYYC
+[2026.09.11-09.31.27:653][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/9/Y8/UB17BIXA2SUYDVWVQDRYYC
+[2026.09.11-09.31.27:653][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/UB17BIXA2SUYDVWVQDRYYCA6A43B284032CDF42E210981521172F9.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/9/Y8/UB17BIXA2SUYDVWVQDRYYC.uasset'
+[2026.09.11-09.31.27:655][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/0/UF/21X9DJTBHZ0D82CLLMDA62
+[2026.09.11-09.31.27:683][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/0/UF/21X9DJTBHZ0D82CLLMDA62
+[2026.09.11-09.31.27:683][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/21X9DJTBHZ0D82CLLMDA6220EB11BE4AEFEA3DBD10DABEDB38D46B.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/0/UF/21X9DJTBHZ0D82CLLMDA62.uasset'
+[2026.09.11-09.31.27:686][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/A/7X/Q65NVZG81C5C5MJ7H1TTBR
+[2026.09.11-09.31.27:714][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/A/7X/Q65NVZG81C5C5MJ7H1TTBR
+[2026.09.11-09.31.27:714][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Q65NVZG81C5C5MJ7H1TTBRD6AB5CA84B7B06236ED942B74C8D73D2.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/A/7X/Q65NVZG81C5C5MJ7H1TTBR.uasset'
+[2026.09.11-09.31.27:717][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/BE/F5YE2L8JKGKI9AO04F9XKU
+[2026.09.11-09.31.27:744][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/BE/F5YE2L8JKGKI9AO04F9XKU
+[2026.09.11-09.31.27:744][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/F5YE2L8JKGKI9AO04F9XKU47C19B994B4AAB61ED4092A641F5CC5F.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/5/BE/F5YE2L8JKGKI9AO04F9XKU.uasset'
+[2026.09.11-09.31.27:747][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/IC/559S39B4PY3JVPG3U3UY8R
+[2026.09.11-09.31.27:780][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/IC/559S39B4PY3JVPG3U3UY8R
+[2026.09.11-09.31.27:780][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/559S39B4PY3JVPG3U3UY8R24803158446E66099E355DA40589360B.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/D/IC/559S39B4PY3JVPG3U3UY8R.uasset'
+[2026.09.11-09.31.27:782][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/L3/BCNTLNSOJNAPN47ORM1BCF
+[2026.09.11-09.31.27:809][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/L3/BCNTLNSOJNAPN47ORM1BCF
+[2026.09.11-09.31.27:809][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/BCNTLNSOJNAPN47ORM1BCF6B9B4EA0448EDF5F533C60A1408A3EA1.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/3/L3/BCNTLNSOJNAPN47ORM1BCF.uasset'
+[2026.09.11-09.31.27:811][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/7/DA/D1IBGKRY44L1EY068RTYBW
+[2026.09.11-09.31.27:838][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/7/DA/D1IBGKRY44L1EY068RTYBW
+[2026.09.11-09.31.27:838][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/D1IBGKRY44L1EY068RTYBW28E746654BD027B462511AB26C2617BA.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/7/DA/D1IBGKRY44L1EY068RTYBW.uasset'
+[2026.09.11-09.31.27:839][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/3C/3S1EL689477IOAC0W10VWE
+[2026.09.11-09.31.27:865][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/3C/3S1EL689477IOAC0W10VWE
+[2026.09.11-09.31.27:865][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/3S1EL689477IOAC0W10VWEC3A17ABA4B8427EBEDF7ECA689966055.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/B/3C/3S1EL689477IOAC0W10VWE.uasset'
+[2026.09.11-09.31.27:868][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/AB/5BXE6J0VPPF9458CE0LK6F
+[2026.09.11-09.31.27:895][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/2/AB/5BXE6J0VPPF9458CE0LK6F
+[2026.09.11-09.31.27:895][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/5BXE6J0VPPF9458CE0LK6FE971225840BDB78F50B06ABC0AD87258.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/2/AB/5BXE6J0VPPF9458CE0LK6F.uasset'
+[2026.09.11-09.31.27:897][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/FG/29P9UDD3HO4BVEP8HALPBN
+[2026.09.11-09.31.27:924][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/FG/29P9UDD3HO4BVEP8HALPBN
+[2026.09.11-09.31.27:925][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/29P9UDD3HO4BVEP8HALPBNFE3A280C4C077670D3A8848E7E8CF112.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/B/FG/29P9UDD3HO4BVEP8HALPBN.uasset'
+[2026.09.11-09.31.27:927][440]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/9/Q7/CHN1KXMXMEUMUHEIY9CSHR
+[2026.09.11-09.31.27:938][440]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/9/Q7/CHN1KXMXMEUMUHEIY9CSHR
+[2026.09.11-09.31.27:938][440]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/CHN1KXMXMEUMUHEIY9CSHR07426E854E2AC5D506F02FAF2E946970.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/9/Q7/CHN1KXMXMEUMUHEIY9CSHR.uasset'
+[2026.09.11-09.31.27:946][440]LogFileHelpers: InternalPromptForCheckoutAndSave took 3.23 sec (total: 1:42 min)
+[2026.09.11-09.31.28:104][440]LogFileHelpers: Saving map 'MainMenuMaps' took 3.990
+[2026.09.11-09.31.28:104][440]Cmd: MAP LOAD FILE="../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/Maps/MainMenuMaps.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.09.11-09.31.28:457][440]LogWorld: UWorld::CleanupWorld for MainMenuMaps, bSessionEnded=true, bCleanupResources=true
+[2026.09.11-09.31.28:472][440]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.09.11-09.31.28:472][440]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Maps/MainMenuMaps.MainMenuMaps
+[2026.09.11-09.31.28:620][440]LogAudio: Display: Audio Device unregistered from world 'MainMenuMaps'.
+[2026.09.11-09.31.28:967][440]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2026.09.11-09.31.28:971][440]LogStreaming: Display: FlushAsyncLoading(684): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.31.28:996][440]LogAudio: Display: Audio Device (ID: 1) registered with world 'MainMenuMaps'.
+[2026.09.11-09.31.28:998][440]LogChaosDD: Creating Chaos Debug Draw Scene for world MainMenuMaps
+[2026.09.11-09.31.29:029][440]LogWorldPartition: ULevel::OnLevelLoaded(MainMenuMaps)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2026.09.11-09.31.29:029][440]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.09.11-09.31.29:030][440]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Maps/MainMenuMaps.MainMenuMaps, World Type = Editor, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.09.11-09.31.29:152][440]LogWorldPartition: Display: WorldPartition initialize took 122.756 ms (total: 2.10 sec)
+[2026.09.11-09.31.29:337][440]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.09.11-09.31.29:379][440]LogUObjectHash: Compacting FUObjectHashTables data took   0.99ms
+[2026.09.11-09.31.29:414][440]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.09.11-09.31.29:421][440]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 6,218ms to complete.
+[2026.09.11-09.31.29:623][440]LogContentValidation: Enabled validators:
+[2026.09.11-09.31.29:623][440]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.09.11-09.31.29:623][440]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.09.11-09.31.29:623][440]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.09.11-09.31.29:623][440]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.09.11-09.31.29:623][440]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.09.11-09.31.29:623][440]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.09.11-09.31.29:623][440]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.09.11-09.31.29:623][440]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.09.11-09.31.29:623][440]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.09.11-09.31.29:623][440]LogContentValidation: Display: Starting to validate 2 assets (95 associated objects such as actors)
+[2026.09.11-09.31.29:623][440]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.09.11-09.31.29:624][440]AssetCheck: /Game/Maps/MainMenuMaps Validating asset
+[2026.09.11-09.31.29:625][440]AssetCheck: /Game/Maps/MainMenuMaps_HLOD0_Instancing Validating asset
+[2026.09.11-09.31.29:625][440]LogContentValidation: Validated asset counts for 9 validators:
+[2026.09.11-09.31.29:625][440]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.09.11-09.31.29:625][440]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.09.11-09.31.29:625][440]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 2
+[2026.09.11-09.31.29:625][440]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.09.11-09.31.29:625][440]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.09.11-09.31.29:625][440]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.09.11-09.31.29:625][440]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.09.11-09.31.29:625][440]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.09.11-09.31.29:625][440]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.09.11-09.31.30:235][440]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SourceControl/UncontrolledChangelists.json
+[2026.09.11-09.31.30:301][441]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.09.11-09.31.37:582][862]LogStreaming: Display: FlushAsyncLoading(779): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.31.38:149][863]LogEditorModes: Warning: ITF Gizmos and Controls have been disabled. The "Foliage" Editor Mode requires the legacy systems.
+[2026.09.11-09.32.39:372][263]LogMaterial: Display: Material /Game/Fab/Megascans/Plants/Wheat_Grass_tdcrdbur/High/tdcrdbur_tier_1/Materials/MI_tdcrdbur.MI_tdcrdbur needed to set usage flag InstancedStaticMeshes
+[2026.09.11-09.32.39:387][263]LogMaterial: Display: Material /Game/Fab/Megascans/Plants/Wheat_Grass_tdcrdbur/High/tdcrdbur_tier_1/Materials/MI_tdcrdbur_Billboard.MI_tdcrdbur_Billboard needed to set usage flag InstancedStaticMeshes
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: ================================================
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Total job queries 4 619, among them cache hits 1 680 (36.37%), DDC hits 1 868 (40.44%), Duplicates 409 (8.85%)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Tracking 2 530 distinct input hashes that result in 1 676 distinct outputs (66.25%)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: RAM used: 17,95 MiB of 819,20 MiB budget. Usage: 2.19%
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Shaders Compiled: 662
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Jobs assigned 662, completed 662 (100%)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Average time worker was idle: 48.97 s
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Time job spent in pending queue: average 2.08 s, longest 13.07 s
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Job execution time: average 1.10 s, max 5.69 s
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Job life time (pending + execution): average 3.18 s, max 13.78
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Shader code size: total 6,891 MiB, numShaders 694, average 10,167 KiB, min 2,105 KiB, max 64,676 KiB
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 121.86 s
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Jobs were issued in 656 batches (only local compilation was used), average 1.01 jobs/batch
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Average processing rate: 5.43 jobs/sec
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Total thread time: 619,84 s
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Total thread preprocess time: 173,815 s
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Percentage time preprocessing: 28.04%
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Effective parallelization: 5.09 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.635832
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS (compiled   15 times, average 2.50 sec, max 4.37 sec, min 0.83 sec)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   17 times, average 2.17 sec, max 5.35 sec, min 1.56 sec)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled   13 times, average 2.02 sec, max 3.37 sec, min 1.66 sec)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled   50 times, average 1.98 sec, max 4.10 sec, min 0.87 sec)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 1.75 sec, max 1.75 sec, min 1.75 sec)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 15.96% of total time (compiled   50 times, average 1.98 sec, max 4.10 sec, min 0.87 sec)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display:                                                 FLumenCardPS - 12.23% of total time (compiled   66 times, average 1.15 sec, max 3.27 sec, min 0.23 sec)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 11.38% of total time (compiled   82 times, average 0.86 sec, max 4.98 sec, min 0.28 sec)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display:                                             FDebugViewModePS - 6.42% of total time (compiled   30 times, average 1.33 sec, max 1.69 sec, min 0.77 sec)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display:                                        FMicropolyRasterizeCS - 6.05% of total time (compiled   15 times, average 2.50 sec, max 4.37 sec, min 0.83 sec)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: === Material stats ===
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Materials Translated:    304
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Material Total Translate Time: 1.14 s
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Material Translation Only: 0.58 s (51%)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.09.11-09.32.57:859][306]LogShaderCompilers: Display: ================================================
+[2026.09.11-09.34.42:691][238]LogFab: Display: Add listing to project - e9c8521d-0d32-46ee-8607-bca13605159a
+[2026.09.11-09.34.42:691][238]LogFab: Display: Listing type - gltf
+[2026.09.11-09.34.47:783][520]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5886.623535
+[2026.09.11-09.34.47:966][531]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.11-09.34.47:966][531]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5886.791016, Update Interval: 329.255646
+[2026.09.11-09.35.04:187][488]LogFab: Display: ../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/Fab/Materials already exists
+[2026.09.11-09.35.04:209][488]LogStreaming: Display: FlushAsyncLoading(780): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.35.04:209][488]LogInterchangeEngine: Display: Interchange import: Using stack [OverridePipeline] to import.
+[2026.09.11-09.35.04:210][488]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/Micpl/AppData/Local/Temp/FabLibrary/e9c8521d-0d32-46ee-8607-bca13605159a/dry_trampled_soil_wcivbfb_4k_ue_high_extracted/wcivbfb_tier_1.gltf]
+[2026.09.11-09.35.04:325][490]LogStreaming: Display: FlushAsyncLoading(781): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.35.04:855][513]LogStreaming: Display: FlushAsyncLoading(785): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.35.05:162][516]LogTexture: Display: Building texture TwoD: /Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_N.T_wcivbfb_4K_N (TFO_BC5, 4096x4096 x1x1x1) (Required Memory Estimate: 1152.999984 MB), EncodeSpeed: Fast
+[2026.09.11-09.35.05:164][516]LogTexture: Display: Building texture TwoD: /Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_B.T_wcivbfb_4K_B (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 1120.999983 MB), EncodeSpeed: Fast
+[2026.09.11-09.35.05:171][517]LogTexture: Display: Building texture TwoD: /Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_ORM.T_wcivbfb_4K_ORM (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 1120.999983 MB), EncodeSpeed: Fast
+[2026.09.11-09.35.05:231][519]LogTexture: Display: Building texture TwoD: /Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_H.T_wcivbfb_4K_H (TFO_BC4, 4096x4096 x1x1x1) (Required Memory Estimate: 1035.666651 MB), EncodeSpeed: Fast
+[2026.09.11-09.35.06:427][574]LogInterchangeEngine: Display: Interchange import completed [C:/Users/Micpl/AppDa...4k_ue_high_extracted/wcivbfb_tier_1.gltf]
+[2026.09.11-09.40.53:329][122]LogUObjectHash: Compacting FUObjectHashTables data took   1.46ms
+[2026.09.11-09.40.53:514][122]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/Maps/MainMenuMaps/D/ZH/EW9LZDBCZJQAOUKIA50Z3A_Auto4
+[2026.09.11-09.40.53:514][122]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EW9LZDBCZJQAOUKIA50Z3A_Auto42464600245D2FCEDC6B264999A49914A.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/__ExternalActors__/Maps/MainMenuMaps/D/ZH/EW9LZDBCZJQAOUKIA50Z3A_Auto4.uasset'
+[2026.09.11-09.40.53:538][122]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/Maps/MainMenuMaps/B/DX/PUIWXRWDG83YN8GSKSDWVQ_Auto4
+[2026.09.11-09.40.53:538][122]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/PUIWXRWDG83YN8GSKSDWVQ_Auto4462E715C489CA0DAD1EAB4B0535A9B9D.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/__ExternalActors__/Maps/MainMenuMaps/B/DX/PUIWXRWDG83YN8GSKSDWVQ_Auto4.uasset'
+[2026.09.11-09.40.53:560][122]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/Maps/MainMenuMaps/1/5I/BI7L2LSUCDKZ2TWEE9PFUJ_Auto4
+[2026.09.11-09.40.53:561][122]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/BI7L2LSUCDKZ2TWEE9PFUJ_Auto4EDD84E8D4361B8629F17FCA0A49A7F69.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/__ExternalActors__/Maps/MainMenuMaps/1/5I/BI7L2LSUCDKZ2TWEE9PFUJ_Auto4.uasset'
+[2026.09.11-09.40.53:563][122]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Maps/MainMenuMaps' took 0.297
+[2026.09.11-09.40.53:563][122]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.297
+[2026.09.11-09.40.53:564][122]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Megascans/Plants/Wheat_Grass_tdcrdbur/High/tdcrdbur_tier_1/Materials/MI_tdcrdbur] ([1] browsable assets)...
+[2026.09.11-09.40.53:564][122]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Plants/Wheat_Grass_tdcrdbur/High/tdcrdbur_tier_1/Materials/MI_tdcrdbur]
+[2026.09.11-09.40.53:580][122]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Megascans/Plants/Wheat_Grass_tdcrdbur/High/tdcrdbur_tier_1/Materials/MI_tdcrdbur_Auto4
+[2026.09.11-09.40.53:580][122]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/MI_tdcrdbur_Auto45B4AB63948EE81C4E831299A0D1496F3.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Megascans/Plants/Wheat_Grass_tdcrdbur/High/tdcrdbur_tier_1/Materials/MI_tdcrdbur_Auto4.uasset'
+[2026.09.11-09.40.53:584][122]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Megascans/Plants/Wheat_Grass_tdcrdbur/High/tdcrdbur_tier_1/Materials/MI_tdcrdbur_Billboard] ([1] browsable assets)...
+[2026.09.11-09.40.53:584][122]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Plants/Wheat_Grass_tdcrdbur/High/tdcrdbur_tier_1/Materials/MI_tdcrdbur_Billboard]
+[2026.09.11-09.40.53:596][122]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Megascans/Plants/Wheat_Grass_tdcrdbur/High/tdcrdbur_tier_1/Materials/MI_tdcrdbur_Billboard_Auto4
+[2026.09.11-09.40.53:596][122]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/MI_tdcrdbur_Billboard_Auto49DC8B2E5465259D0B42B128132228D38.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Megascans/Plants/Wheat_Grass_tdcrdbur/High/tdcrdbur_tier_1/Materials/MI_tdcrdbur_Billboard_Auto4.uasset'
+[2026.09.11-09.40.53:602][122]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_N] ([1] browsable assets)...
+[2026.09.11-09.40.53:612][122]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_N.T_wcivbfb_4K_N]
+[2026.09.11-09.40.53:612][122]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_N]
+[2026.09.11-09.40.53:715][122]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_N_Auto4
+[2026.09.11-09.40.53:715][122]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/T_wcivbfb_4K_N_Auto4D5F641B8476206C375A099B4109F2969.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_N_Auto4.uasset'
+[2026.09.11-09.40.53:718][122]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_ORM] ([1] browsable assets)...
+[2026.09.11-09.40.53:724][122]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_ORM.T_wcivbfb_4K_ORM]
+[2026.09.11-09.40.53:724][122]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_ORM]
+[2026.09.11-09.40.53:834][122]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_ORM_Auto4
+[2026.09.11-09.40.53:834][122]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/T_wcivbfb_4K_ORM_Auto452B529DF4155FA672530B29C65F8FEE1.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_ORM_Auto4.uasset'
+[2026.09.11-09.40.53:837][122]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_B] ([1] browsable assets)...
+[2026.09.11-09.40.53:845][122]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_B.T_wcivbfb_4K_B]
+[2026.09.11-09.40.53:845][122]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_B]
+[2026.09.11-09.40.53:937][122]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_B_Auto4
+[2026.09.11-09.40.53:937][122]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/T_wcivbfb_4K_B_Auto4748E3F464F23E4AAA182AF90F7F67C57.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_B_Auto4.uasset'
+[2026.09.11-09.40.53:940][122]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_H] ([1] browsable assets)...
+[2026.09.11-09.40.53:943][122]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_H.T_wcivbfb_4K_H]
+[2026.09.11-09.40.53:943][122]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_H]
+[2026.09.11-09.40.54:042][122]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_H_Auto4
+[2026.09.11-09.40.54:042][122]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/T_wcivbfb_4K_H_Auto4DA59DC1C44B7B242DE4B0CB033519DD2.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Textures/T_wcivbfb_4K_H_Auto4.uasset'
+[2026.09.11-09.40.54:045][122]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Materials/MI_wcivbfb] ([1] browsable assets)...
+[2026.09.11-09.40.54:210][122]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Materials/MI_wcivbfb.MI_wcivbfb]
+[2026.09.11-09.40.54:210][122]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Materials/MI_wcivbfb]
+[2026.09.11-09.40.54:223][122]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Materials/MI_wcivbfb_Auto4
+[2026.09.11-09.40.54:223][122]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/MI_wcivbfb_Auto4065ACBB348856A564EEEAEA0A963249E.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Megascans/Surfaces/Dry_Trampled_Soil_wcivbfb/High/wcivbfb_tier_1/Materials/MI_wcivbfb_Auto4.uasset'
+[2026.09.11-09.40.54:225][122]LogFileHelpers: Auto-saving content packages took 0.662
+[2026.09.11-09.40.57:945][134]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6256.773926
+[2026.09.11-09.40.58:941][137]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.11-09.40.58:941][137]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6257.434570, Update Interval: 303.521240
+[2026.09.11-09.44.36:867][321]LogFab: Display: Add listing to project - 47962aff-212c-45d4-b98f-eeadfc8229f4
+[2026.09.11-09.44.36:867][321]LogFab: Display: Listing type - fbx
+[2026.09.11-09.44.37:565][335]LogStreaming: Display: FlushAsyncLoading(786): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.44.37:566][335]LogInterchangeEngine: Display: Interchange import: Using stack [OverridePipeline] to import.
+[2026.09.11-09.44.37:567][335]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/Micpl/AppData/Local/Temp/FabLibrary/47962aff-212c-45d4-b98f-eeadfc8229f4/source_extracted/wood medieval defense1.fbx]
+[2026.09.11-09.44.37:573][335]LogInterchangeEngine: Display: Interchange import: Using stack [OverridePipeline] to import.
+[2026.09.11-09.44.37:579][335]LogInterchangeEngine: Display: Interchange import: Using stack [OverridePipeline] to import.
+[2026.09.11-09.44.37:585][335]LogInterchangeEngine: Display: Interchange import: Using stack [OverridePipeline] to import.
+[2026.09.11-09.44.37:840][345]LogInterchangeImport: Translation (FBXSDK) of wood medieval defense1.fbx in [0 min 0.235 s]
+[2026.09.11-09.44.37:890][347]LogStreaming: Display: FlushAsyncLoading(790): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.44.37:944][348]LogStreaming: Display: FlushAsyncLoading(791): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.44.38:010][349]LogStaticMesh: Display: Building static mesh wood_medieval_defense1 (Required Memory Estimate: 8.223846 MB)...
+[2026.09.11-09.44.38:096][355]LogStaticMesh: Built static mesh [0.09s] /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense1.wood_medieval_defense1
+[2026.09.11-09.44.38:244][357]LogInterchangeImport: Imported (FBXSDK) of wood medieval defense1.fbx in [0 min 0.639 s]
+[2026.09.11-09.44.38:245][357]LogInterchangeImport: MeshPayload (FBXSDK) of wood medieval defense1.fbx, [1 5328 2684], in [0 min 0.030 s]
+[2026.09.11-09.44.38:250][357]LogInterchangeEngine: Display: Interchange import completed [C:/Users/Micpl/AppDa...9f4/source_extracted/wood medieval defense1.fbx]
+[2026.09.11-09.44.38:269][357]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/Micpl/AppData/Local/Temp/FabLibrary/47962aff-212c-45d4-b98f-eeadfc8229f4/source_extracted/wood medieval defense2.fbx]
+[2026.09.11-09.44.38:723][382]LogInterchangeImport: Translation (FBXSDK) of wood medieval defense2.fbx in [0 min 0.438 s]
+[2026.09.11-09.44.38:747][383]LogStreaming: Display: FlushAsyncLoading(792): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.44.38:850][385]LogStreaming: Display: FlushAsyncLoading(793): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.44.38:912][387]LogStaticMesh: Display: Building static mesh wood_medieval_defense2 (Required Memory Estimate: 22.090098 MB)...
+[2026.09.11-09.44.39:131][400]LogStaticMesh: Built static mesh [0.22s] /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense2.wood_medieval_defense2
+[2026.09.11-09.44.39:582][404]LogInterchangeImport: Imported (FBXSDK) of wood medieval defense2.fbx in [0 min 1.297 s]
+[2026.09.11-09.44.39:582][404]LogInterchangeImport: MeshPayload (FBXSDK) of wood medieval defense2.fbx, [1 14288 7306], in [0 min 0.065 s]
+[2026.09.11-09.44.39:587][404]LogInterchangeEngine: Display: Interchange import completed [C:/Users/Micpl/AppDa...9f4/source_extracted/wood medieval defense2.fbx]
+[2026.09.11-09.44.39:600][404]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/Micpl/AppData/Local/Temp/FabLibrary/47962aff-212c-45d4-b98f-eeadfc8229f4/source_extracted/wood medieval defense3.fbx]
+[2026.09.11-09.44.40:072][428]LogInterchangeImport: Translation (FBXSDK) of wood medieval defense3.fbx in [0 min 0.454 s]
+[2026.09.11-09.44.40:088][429]LogStreaming: Display: FlushAsyncLoading(794): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.44.40:172][431]LogStreaming: Display: FlushAsyncLoading(795): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.44.40:232][433]LogStaticMesh: Display: Building static mesh wood_medieval_defense3 (Required Memory Estimate: 17.59071 MB)...
+[2026.09.11-09.44.40:400][443]LogStaticMesh: Built static mesh [0.17s] /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3
+[2026.09.11-09.44.40:799][446]LogInterchangeImport: Imported (FBXSDK) of wood medieval defense3.fbx in [0 min 1.180 s]
+[2026.09.11-09.44.40:799][446]LogInterchangeImport: MeshPayload (FBXSDK) of wood medieval defense3.fbx, [1 11388 5830], in [0 min 0.048 s]
+[2026.09.11-09.44.40:804][446]LogInterchangeEngine: Display: Interchange import completed [C:/Users/Micpl/AppDa...9f4/source_extracted/wood medieval defense3.fbx]
+[2026.09.11-09.44.40:822][446]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/Micpl/AppData/Local/Temp/FabLibrary/47962aff-212c-45d4-b98f-eeadfc8229f4/source_extracted/wood medieval defense4.fbx]
+[2026.09.11-09.44.41:314][465]LogInterchangeImport: Translation (FBXSDK) of wood medieval defense4.fbx in [0 min 0.442 s]
+[2026.09.11-09.44.41:354][466]LogStreaming: Display: FlushAsyncLoading(796): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.44.41:469][468]LogStreaming: Display: FlushAsyncLoading(797): 1 QueuedPackages, 0 AsyncPackages
+[2026.09.11-09.44.41:639][471]LogStaticMesh: Display: Building static mesh wood_medieval_defense4 (Required Memory Estimate: 23.552869 MB)...
+[2026.09.11-09.44.41:874][485]LogStaticMesh: Built static mesh [0.24s] /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense4.wood_medieval_defense4
+[2026.09.11-09.44.42:052][488]LogInterchangeImport: Imported (FBXSDK) of wood medieval defense4.fbx in [0 min 1.180 s]
+[2026.09.11-09.44.42:052][488]LogInterchangeImport: MeshPayload (FBXSDK) of wood medieval defense4.fbx, [1 15228 7798], in [0 min 0.074 s]
+[2026.09.11-09.44.42:056][488]LogInterchangeEngine: Display: Interchange import completed [C:/Users/Micpl/AppDa...9f4/source_extracted/wood medieval defense4.fbx]
+[2026.09.11-09.44.48:022][836]LogActorComponent: UnregisterComponent: (/Engine/Transient.SphereBrushComponent) Not registered. Aborting.
+[2026.09.11-09.45.11:594][208]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3
+[2026.09.11-09.45.11:594][208]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3
+[2026.09.11-09.45.11:594][208]LogActorFactory: Actor Factory spawned StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3 as actor: StaticMeshActor /Game/Maps/MainMenuMaps.MainMenuMaps:PersistentLevel.StaticMeshActor_0
+[2026.09.11-09.45.15:527][438]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2026.09.11-09.45.15:534][438]LogEditorActor: Deleted 0 Actors (0.044 secs)
+[2026.09.11-09.45.15:540][438]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3
+[2026.09.11-09.45.15:540][438]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3
+[2026.09.11-09.45.15:543][438]LogActorFactory: Actor Factory spawned StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3 as actor: StaticMeshActor /Game/Maps/MainMenuMaps.MainMenuMaps:PersistentLevel.StaticMeshActor_UAID_60CF84D2E432AB0003_1546896930
+[2026.09.11-09.47.00:650][507]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6619.484375
+[2026.09.11-09.47.01:650][510]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.11-09.47.01:650][510]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6620.151367, Update Interval: 335.018158
+[2026.09.11-09.50.56:265][211]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3
+[2026.09.11-09.50.56:265][211]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3
+[2026.09.11-09.50.56:265][211]LogActorFactory: Actor Factory spawned StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3 as actor: StaticMeshActor /Game/Maps/MainMenuMaps.MainMenuMaps:PersistentLevel.StaticMeshActor_1
+[2026.09.11-09.51.04:455][688]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2026.09.11-09.51.04:462][688]LogEditorActor: Deleted 0 Actors (0.046 secs)
+[2026.09.11-09.51.04:468][688]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3
+[2026.09.11-09.51.04:468][688]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3
+[2026.09.11-09.51.04:471][688]LogActorFactory: Actor Factory spawned StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3 as actor: StaticMeshActor /Game/Maps/MainMenuMaps.MainMenuMaps:PersistentLevel.StaticMeshActor_UAID_60CF84D2E432AB0003_1895824931
+[2026.09.11-09.53.15:375][315]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 6994.214844
+[2026.09.11-09.53.16:374][317]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.11-09.53.16:374][317]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 6994.881348, Update Interval: 303.032318
+[2026.09.11-09.53.28:156][352]LogUObjectHash: Compacting FUObjectHashTables data took   0.48ms
+[2026.09.11-09.53.28:172][352]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/Maps/MainMenuMaps/1/Y2/BLXE954TB3S3JHD476EO2E_Auto5
+[2026.09.11-09.53.28:172][352]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/BLXE954TB3S3JHD476EO2E_Auto5A0CDE55D421960F2E924F5A8A1FEDEB5.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/__ExternalActors__/Maps/MainMenuMaps/1/Y2/BLXE954TB3S3JHD476EO2E_Auto5.uasset'
+[2026.09.11-09.53.28:186][352]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/Maps/MainMenuMaps/6/A0/SSB1DO5EC3PRG9NCIQ5Q3O_Auto5
+[2026.09.11-09.53.28:186][352]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SSB1DO5EC3PRG9NCIQ5Q3O_Auto5511C4A5D4F6DBB046350519A0EC09559.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/__ExternalActors__/Maps/MainMenuMaps/6/A0/SSB1DO5EC3PRG9NCIQ5Q3O_Auto5.uasset'
+[2026.09.11-09.53.28:188][352]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Maps/MainMenuMaps' took 0.095
+[2026.09.11-09.53.28:188][352]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.095
+[2026.09.11-09.53.28:189][352]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto1] ([1] browsable assets)...
+[2026.09.11-09.53.28:364][352]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto1.barracon_junto1]
+[2026.09.11-09.53.28:364][352]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto1]
+[2026.09.11-09.53.28:377][352]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto1_Auto5
+[2026.09.11-09.53.28:377][352]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/barracon_junto1_Auto5EF9338FC47477C57995F1AA8BFD124CE.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto1_Auto5.uasset'
+[2026.09.11-09.53.28:379][352]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense1] ([1] browsable assets)...
+[2026.09.11-09.53.28:456][352]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense1.wood_medieval_defense1]
+[2026.09.11-09.53.28:456][352]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense1]
+[2026.09.11-09.53.28:476][352]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense1_Auto5
+[2026.09.11-09.53.28:476][352]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/wood_medieval_defense1_Auto59399F8D14742D24DBD5D06A8398D0475.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense1_Auto5.uasset'
+[2026.09.11-09.53.28:479][352]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_2] ([1] browsable assets)...
+[2026.09.11-09.53.28:512][352]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_2.barracon_junto_2]
+[2026.09.11-09.53.28:512][352]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_2]
+[2026.09.11-09.53.28:526][352]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_2_Auto5
+[2026.09.11-09.53.28:526][352]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/barracon_junto_2_Auto5DB9387AD4DE0A76A2898FCB7EBC45630.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_2_Auto5.uasset'
+[2026.09.11-09.53.28:528][352]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense2] ([1] browsable assets)...
+[2026.09.11-09.53.28:587][352]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense2.wood_medieval_defense2]
+[2026.09.11-09.53.28:587][352]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense2]
+[2026.09.11-09.53.28:613][352]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense2_Auto5
+[2026.09.11-09.53.28:613][352]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/wood_medieval_defense2_Auto5144CC9A74DFBD28B695460B6F35D1E22.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense2_Auto5.uasset'
+[2026.09.11-09.53.28:615][352]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_3] ([1] browsable assets)...
+[2026.09.11-09.53.28:641][352]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_3.barracon_junto_3]
+[2026.09.11-09.53.28:641][352]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_3]
+[2026.09.11-09.53.28:654][352]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_3_Auto5
+[2026.09.11-09.53.28:654][352]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/barracon_junto_3_Auto5657CEF594FFE327AE8C2AC96339FB864.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_3_Auto5.uasset'
+[2026.09.11-09.53.28:656][352]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3] ([1] browsable assets)...
+[2026.09.11-09.53.28:722][352]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3.wood_medieval_defense3]
+[2026.09.11-09.53.28:722][352]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3]
+[2026.09.11-09.53.28:749][352]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3_Auto5
+[2026.09.11-09.53.28:749][352]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/wood_medieval_defense3_Auto52AC9F8344EF9CE91301927ADF25C0430.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense3_Auto5.uasset'
+[2026.09.11-09.53.28:751][352]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_4] ([1] browsable assets)...
+[2026.09.11-09.53.28:768][352]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_4.barracon_junto_4]
+[2026.09.11-09.53.28:768][352]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_4]
+[2026.09.11-09.53.28:778][352]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_4_Auto5
+[2026.09.11-09.53.28:778][352]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/barracon_junto_4_Auto5E9E5DB744256C0C3048626A3BC8D2C14.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/barracon_junto_4_Auto5.uasset'
+[2026.09.11-09.53.28:781][352]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense4] ([1] browsable assets)...
+[2026.09.11-09.53.28:811][352]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense4.wood_medieval_defense4]
+[2026.09.11-09.53.28:811][352]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense4]
+[2026.09.11-09.53.28:835][352]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense4_Auto5
+[2026.09.11-09.53.28:835][352]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/wood_medieval_defense4_Auto575AE801F487FB8C4401C30BAB02261BC.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/Fab/Medieval_Defense_Spikes_Fences_Walls_Low-poly_3D_model/wood_medieval_defense4_Auto5.uasset'
+[2026.09.11-09.53.28:837][352]LogFileHelpers: Auto-saving content packages took 0.649
+[2026.09.11-09.55.24:482][548]LogRenderer: Warning: [VSM] Non-Nanite Marking Job Queue overflow. Performance may be affected. This occurs when many non-nanite meshes cover a large area of the shadow map.
+[2026.09.11-09.55.48:537][981]Cmd: EDIT COPY
+[2026.09.11-09.55.49:276][ 25]Cmd: EDIT PASTE
+[2026.09.11-09.56.11:236][332]Cmd: EDIT COPY
+[2026.09.11-09.56.11:670][357]Cmd: EDIT PASTE
+[2026.09.11-09.56.36:121][813]Cmd: EDIT COPY
+[2026.09.11-09.56.36:647][843]Cmd: EDIT PASTE
+[2026.09.11-09.56.43:237][230]Cmd: DUPLICATE
+[2026.09.11-09.56.43:237][230]Cmd: ACTOR DUPLICATE
+[2026.09.11-09.56.53:121][814]Cmd: DUPLICATE
+[2026.09.11-09.56.53:121][814]Cmd: ACTOR DUPLICATE
+[2026.09.11-09.57.08:061][700]Cmd: DUPLICATE
+[2026.09.11-09.57.08:061][700]Cmd: ACTOR DUPLICATE
+[2026.09.11-09.57.16:315][184]Cmd: DUPLICATE
+[2026.09.11-09.57.16:315][184]Cmd: ACTOR DUPLICATE
+[2026.09.11-09.58.45:109][476]LogDerivedDataCache: C:/Users/Micpl/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:33.232 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 17518 files in 17902 folders with total size 591 MiB.
+[2026.09.11-09.58.51:401][494]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 7330.241211
+[2026.09.11-09.58.52:402][497]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.11-09.58.52:402][497]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 7330.908203, Update Interval: 355.288544
+[2026.09.11-10.00.00:852][165]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.09.11-10.00.00:911][165]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/ZH/EW9LZDBCZJQAOUKIA50Z3A
+[2026.09.11-10.00.01:083][165]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/ZH/EW9LZDBCZJQAOUKIA50Z3A
+[2026.09.11-10.00.01:083][165]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EW9LZDBCZJQAOUKIA50Z3A06303F3A4AAD9CC3F36D53BE8AA333DE.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/D/ZH/EW9LZDBCZJQAOUKIA50Z3A.uasset'
+[2026.09.11-10.00.01:086][165]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/DX/PUIWXRWDG83YN8GSKSDWVQ
+[2026.09.11-10.00.01:097][165]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/DX/PUIWXRWDG83YN8GSKSDWVQ
+[2026.09.11-10.00.01:097][165]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/PUIWXRWDG83YN8GSKSDWVQ3EDAE3944D30F1BE9A189CB849AE7B6C.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/B/DX/PUIWXRWDG83YN8GSKSDWVQ.uasset'
+[2026.09.11-10.00.01:100][165]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/5I/BI7L2LSUCDKZ2TWEE9PFUJ
+[2026.09.11-10.00.01:113][165]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/5I/BI7L2LSUCDKZ2TWEE9PFUJ
+[2026.09.11-10.00.01:113][165]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/BI7L2LSUCDKZ2TWEE9PFUJ4788619A453DB0AC968FC6ABD02D0E57.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/1/5I/BI7L2LSUCDKZ2TWEE9PFUJ.uasset'
+[2026.09.11-10.00.01:118][165]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/Y2/BLXE954TB3S3JHD476EO2E
+[2026.09.11-10.00.01:129][165]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/1/Y2/BLXE954TB3S3JHD476EO2E
+[2026.09.11-10.00.01:129][165]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/BLXE954TB3S3JHD476EO2E0964AC47462366DACAF3ABB97A313E3F.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/1/Y2/BLXE954TB3S3JHD476EO2E.uasset'
+[2026.09.11-10.00.01:131][165]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/6/A0/SSB1DO5EC3PRG9NCIQ5Q3O
+[2026.09.11-10.00.01:140][165]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/6/A0/SSB1DO5EC3PRG9NCIQ5Q3O
+[2026.09.11-10.00.01:140][165]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SSB1DO5EC3PRG9NCIQ5Q3O126B8D22489C2C6C672C59B83AA239BA.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/6/A0/SSB1DO5EC3PRG9NCIQ5Q3O.uasset'
+[2026.09.11-10.00.01:143][165]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/7/KL/QP5521RM7AHV790FFK76F7
+[2026.09.11-10.00.01:152][165]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/7/KL/QP5521RM7AHV790FFK76F7
+[2026.09.11-10.00.01:152][165]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/QP5521RM7AHV790FFK76F7257AFE1A45C7D686B3872BA75CF914C0.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/7/KL/QP5521RM7AHV790FFK76F7.uasset'
+[2026.09.11-10.00.01:154][165]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/EA/ZN0R2ZJRQI5D8YW5AXRSCT
+[2026.09.11-10.00.01:163][165]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/E/EA/ZN0R2ZJRQI5D8YW5AXRSCT
+[2026.09.11-10.00.01:163][165]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/ZN0R2ZJRQI5D8YW5AXRSCT5C00487F4EC36791E2D5128EC3ACE540.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/E/EA/ZN0R2ZJRQI5D8YW5AXRSCT.uasset'
+[2026.09.11-10.00.01:166][165]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/U1/WARAQAD3ZDXSBJR0G9X9FH
+[2026.09.11-10.00.01:175][165]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/B/U1/WARAQAD3ZDXSBJR0G9X9FH
+[2026.09.11-10.00.01:175][165]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/WARAQAD3ZDXSBJR0G9X9FHF8014D6546F0095D2E0AFD8DFF4C8764.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/B/U1/WARAQAD3ZDXSBJR0G9X9FH.uasset'
+[2026.09.11-10.00.01:178][165]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/A/T8/RPL22KBVJB3BMW64OFRCE6
+[2026.09.11-10.00.01:187][165]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/A/T8/RPL22KBVJB3BMW64OFRCE6
+[2026.09.11-10.00.01:187][165]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/RPL22KBVJB3BMW64OFRCE6E27B432840A00BC4BB1CE2B2588F6C27.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/A/T8/RPL22KBVJB3BMW64OFRCE6.uasset'
+[2026.09.11-10.00.01:189][165]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/5Y/J6JN8O4L909S43LWA1B8SC
+[2026.09.11-10.00.01:199][165]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/5/5Y/J6JN8O4L909S43LWA1B8SC
+[2026.09.11-10.00.01:199][165]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/J6JN8O4L909S43LWA1B8SCE6BE8AE74ADA26A635CDBB9169894AB5.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/5/5Y/J6JN8O4L909S43LWA1B8SC.uasset'
+[2026.09.11-10.00.01:201][165]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/C/W5/NLR3YQBA4M3V77D4X6JWG4
+[2026.09.11-10.00.01:211][165]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/C/W5/NLR3YQBA4M3V77D4X6JWG4
+[2026.09.11-10.00.01:211][165]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/NLR3YQBA4M3V77D4X6JWG4298574A84F877F27DC36EE91A2D86DCD.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/C/W5/NLR3YQBA4M3V77D4X6JWG4.uasset'
+[2026.09.11-10.00.01:213][165]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/XF/F3APETX7Y1ZQMT5EOI803Z
+[2026.09.11-10.00.01:222][165]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/3/XF/F3APETX7Y1ZQMT5EOI803Z
+[2026.09.11-10.00.01:223][165]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/F3APETX7Y1ZQMT5EOI803Z313A45D7417864F88928588738D842A6.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/3/XF/F3APETX7Y1ZQMT5EOI803Z.uasset'
+[2026.09.11-10.00.01:239][165]LogFileHelpers: InternalPromptForCheckoutAndSave took 387.663 ms (total: 1:42 min)
+[2026.09.11-10.00.01:352][165]LogContentValidation: Enabled validators:
+[2026.09.11-10.00.01:353][165]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.09.11-10.00.01:353][165]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.09.11-10.00.01:353][165]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.09.11-10.00.01:353][165]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.09.11-10.00.01:353][165]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.09.11-10.00.01:353][165]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.09.11-10.00.01:353][165]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.09.11-10.00.01:353][165]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.09.11-10.00.01:353][165]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.09.11-10.00.01:353][165]LogContentValidation: Display: Starting to validate 1 assets (12 associated objects such as actors)
+[2026.09.11-10.00.01:353][165]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.09.11-10.00.01:353][165]AssetCheck: /Game/Maps/MainMenuMaps Validating asset
+[2026.09.11-10.00.01:353][165]LogContentValidation: Validated asset counts for 9 validators:
+[2026.09.11-10.00.01:353][165]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.09.11-10.00.01:353][165]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.09.11-10.00.01:353][165]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.09.11-10.00.01:353][165]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.09.11-10.00.01:353][165]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.09.11-10.00.01:353][165]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.09.11-10.00.01:354][165]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.09.11-10.00.01:354][165]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.09.11-10.00.01:354][165]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.09.11-10.00.01:407][165]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SourceControl/UncontrolledChangelists.json
+[2026.09.11-10.05.42:016][441]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 7740.852539
+[2026.09.11-10.05.43:013][444]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.11-10.05.43:013][444]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 7741.514160, Update Interval: 340.410767
