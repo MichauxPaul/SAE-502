@@ -4769,3 +4769,135 @@ LogConfig: Set CVar [[r.PSOPrecache.GlobalShaders:1]]
 [2026.09.14-14.52.44:136][901]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/StormCloud/MI_StormCloud_Auto1
 [2026.09.14-14.52.44:136][901]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/MI_StormCloud_Auto1ED191090457171263123A9BD7D60AA54.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/StormCloud/MI_StormCloud_Auto1.uasset'
 [2026.09.14-14.52.44:139][901]LogFileHelpers: Auto-saving content packages took 0.291
+[2026.09.14-14.56.19:522][548]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 10554.389648
+[2026.09.14-14.56.20:522][551]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.14-14.56.20:522][551]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 10555.057617, Update Interval: 329.429596
+[2026.09.14-14.58.11:222][598]LogEditorModes: Warning: ITF Gizmos and Controls have been disabled. The "Foliage" Editor Mode requires the legacy systems.
+[2026.09.14-14.58.42:254][326]LogActorComponent: UnregisterComponent: (/Engine/Transient.SphereBrushComponent) Not registered. Aborting.
+[2026.09.14-14.59.52:677][719]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.09.14-14.59.52:723][719]LogFileHelpers: Saving Package: /Game/StormCloud/MI_StormCloud
+[2026.09.14-14.59.52:723][719]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/StormCloud/MI_StormCloud] ([1] browsable assets)...
+[2026.09.14-14.59.52:724][719]OBJ SavePackage: Finished generating thumbnails for package [/Game/StormCloud/MI_StormCloud]
+[2026.09.14-14.59.52:884][719]LogUObjectHash: Compacting FUObjectHashTables data took   1.94ms
+[2026.09.14-14.59.52:929][719]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2026.09.14-14.59.52:944][719]LogSavePackage: Moving output files for package: /Game/StormCloud/MI_StormCloud
+[2026.09.14-14.59.52:945][719]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/MI_StormCloudDF32380B4892C07AF803729D5E16B652.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/StormCloud/MI_StormCloud.uasset'
+[2026.09.14-14.59.52:957][719]LogFileHelpers: InternalPromptForCheckoutAndSave took 280.079 ms (total: 9.56 sec)
+[2026.09.14-14.59.53:007][719]LogContentValidation: Enabled validators:
+[2026.09.14-14.59.53:007][719]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.09.14-14.59.53:007][719]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.09.14-14.59.53:007][719]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.09.14-14.59.53:007][719]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.09.14-14.59.53:007][719]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.09.14-14.59.53:007][719]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.09.14-14.59.53:007][719]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.09.14-14.59.53:007][719]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.09.14-14.59.53:007][719]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.09.14-14.59.53:007][719]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.09.14-14.59.53:007][719]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.09.14-14.59.53:008][719]AssetCheck: /Game/StormCloud/MI_StormCloud Validating asset
+[2026.09.14-14.59.53:008][719]LogContentValidation: Validated asset counts for 9 validators:
+[2026.09.14-14.59.53:008][719]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.09.14-14.59.53:008][719]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.09.14-14.59.53:008][719]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.09.14-14.59.53:008][719]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.09.14-14.59.53:008][719]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.09.14-14.59.53:008][719]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.09.14-14.59.53:008][719]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.09.14-14.59.53:008][719]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.09.14-14.59.53:008][719]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.09.14-15.02.42:677][114]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 10937.522461
+[2026.09.14-15.02.43:676][116]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.14-15.02.43:676][116]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 10938.189453, Update Interval: 322.141785
+[2026.09.14-15.02.44:796][119]LogUObjectHash: Compacting FUObjectHashTables data took   1.13ms
+[2026.09.14-15.02.44:800][119]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/Maps/MainMenuMaps' took 0.074
+[2026.09.14-15.02.44:801][119]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/StormCloud/MI_StormCloud] ([1] browsable assets)...
+[2026.09.14-15.02.45:044][119]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/StormCloud/MI_StormCloud.MI_StormCloud]
+[2026.09.14-15.02.45:044][119]OBJ SavePackage: Finished generating thumbnails for package [/Game/StormCloud/MI_StormCloud]
+[2026.09.14-15.02.45:082][119]LogUObjectHash: Compacting FUObjectHashTables data took   0.42ms
+[2026.09.14-15.02.45:122][119]LogUObjectHash: Compacting FUObjectHashTables data took   0.42ms
+[2026.09.14-15.02.45:137][119]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/StormCloud/MI_StormCloud_Auto2
+[2026.09.14-15.02.45:137][119]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/MI_StormCloud_Auto26F701EFD4CE4E5769AF82CA12EFC2E3A.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Autosaves/Game/StormCloud/MI_StormCloud_Auto2.uasset'
+[2026.09.14-15.02.45:138][119]LogFileHelpers: Auto-saving content packages took 0.337
+[2026.09.14-15.02.50:892][138]LogDerivedDataCache: C:/Users/Micpl/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:34.404 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 17854 files in 18342 folders with total size 676 MiB.
+[2026.09.14-15.08.26:771][229]LogSlate: Window 'MI_StormCloud' being destroyed
+[2026.09.14-15.08.26:797][229]LogSlate: Window 'MI_StormCloud' being destroyed
+[2026.09.14-15.08.27:010][229]LogUObjectHash: Compacting FUObjectHashTables data took   4.18ms
+[2026.09.14-15.08.27:107][229]LogUObjectHash: Compacting FUObjectHashTables data took   0.64ms
+[2026.09.14-15.08.27:378][229]LogWorld: UWorld::CleanupWorld for World_10, bSessionEnded=true, bCleanupResources=true
+[2026.09.14-15.08.27:390][229]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.09.14-15.08.27:589][229]LogUObjectHash: Compacting FUObjectHashTables data took   0.98ms
+[2026.09.14-15.08.38:115][548]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2026.09.14-15.08.38:277][548]LogContentBrowser: Creating deferred item: NewFolder
+[2026.09.14-15.08.38:296][549]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2026.09.14-15.08.42:142][656]LogContentBrowser: Attempting asset rename: NewFolder -> Audio
+[2026.09.14-15.08.42:144][656]LogContentBrowser: End creating deferred item NewFolder
+[2026.09.14-15.08.47:921][788]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11302.787109
+[2026.09.14-15.08.48:169][793]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.14-15.08.48:169][793]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11302.985352, Update Interval: 315.416107
+[2026.09.14-15.09.00:757][359]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2026.09.14-15.09.00:769][359]LogContentBrowser: Creating deferred item: NewFolder
+[2026.09.14-15.09.00:800][361]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2026.09.14-15.09.05:136][467]LogContentBrowser: Attempting asset rename: NewFolder -> SFX
+[2026.09.14-15.09.05:139][467]LogContentBrowser: End creating deferred item NewFolder
+[2026.09.14-15.09.10:981][709]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2026.09.14-15.09.10:993][709]LogContentBrowser: Creating deferred item: NewFolder
+[2026.09.14-15.09.11:027][711]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2026.09.14-15.09.15:985][826]LogContentBrowser: Attempting asset rename: NewFolder -> Sorm
+[2026.09.14-15.09.15:986][826]LogContentBrowser: End creating deferred item NewFolder
+[2026.09.14-15.09.25:353][103]LogContentBrowser: Attempting asset rename: Sorm -> Storm
+[2026.09.14-15.09.25:441][103]LogUObjectHash: Compacting FUObjectHashTables data took   1.31ms
+[2026.09.14-15.14.51:873][125]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11666.729492
+[2026.09.14-15.14.52:875][128]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.14-15.14.52:875][128]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11667.397461, Update Interval: 325.457916
+[2026.09.14-15.21.08:568][255]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12043.422852
+[2026.09.14-15.21.09:568][258]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.14-15.21.09:568][258]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12044.089844, Update Interval: 338.722504
+[2026.09.14-15.27.26:580][389]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12421.422852
+[2026.09.14-15.27.27:580][392]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.14-15.27.27:580][392]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12422.087891, Update Interval: 313.744324
+[2026.09.14-15.33.34:256][492]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12789.088867
+[2026.09.14-15.33.35:251][495]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.14-15.33.35:251][495]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12789.750977, Update Interval: 316.181519
+[2026.09.14-15.39.27:294][551]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 13142.125977
+[2026.09.14-15.39.28:292][554]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.14-15.39.28:293][554]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 13142.791016, Update Interval: 341.529602
+[2026.09.14-15.45.55:307][715]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 13530.142578
+[2026.09.14-15.45.56:308][718]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.09.14-15.45.56:308][718]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 13530.807617, Update Interval: 345.753967
+[2026.09.14-15.46.32:106][882]LogUObjectHash: Compacting FUObjectHashTables data took   3.61ms
+[2026.09.14-15.46.33:775][882]LogSlate: Window 'Save Content' being destroyed
+[2026.09.14-15.46.33:889][882]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.09.14-15.46.33:953][882]LogFileHelpers: Saving Package: /Game/StormCloud/MI_StormCloud
+[2026.09.14-15.46.33:954][882]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/StormCloud/MI_StormCloud] ([1] browsable assets)...
+[2026.09.14-15.46.33:954][882]OBJ SavePackage: Finished generating thumbnails for package [/Game/StormCloud/MI_StormCloud]
+[2026.09.14-15.46.33:974][882]LogSavePackage: Moving output files for package: /Game/StormCloud/MI_StormCloud
+[2026.09.14-15.46.33:976][882]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/MI_StormCloud7E97374845B8BA8609DA669DEBD283A2.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/StormCloud/MI_StormCloud.uasset'
+[2026.09.14-15.46.33:989][882]LogFileHelpers: Saving Package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/B0/SR9HVDLF7SWTEKPBWSGPUS
+[2026.09.14-15.46.34:027][882]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Maps/MainMenuMaps/D/B0/SR9HVDLF7SWTEKPBWSGPUS
+[2026.09.14-15.46.34:028][882]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/SR9HVDLF7SWTEKPBWSGPUSE1A4E237484A86C43007178DB50F15C4.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/__ExternalActors__/Maps/MainMenuMaps/D/B0/SR9HVDLF7SWTEKPBWSGPUS.uasset'
+[2026.09.14-15.46.34:066][882]LogFileHelpers: InternalPromptForCheckoutAndSave took 177.531 ms (total: 9.74 sec)
+[2026.09.14-15.46.34:154][882]LogContentValidation: Enabled validators:
+[2026.09.14-15.46.34:154][882]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.09.14-15.46.34:154][882]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.09.14-15.46.34:154][882]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.09.14-15.46.34:154][882]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.09.14-15.46.34:154][882]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.09.14-15.46.34:154][882]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.09.14-15.46.34:154][882]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.09.14-15.46.34:155][882]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.09.14-15.46.34:155][882]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.09.14-15.46.34:155][882]LogContentValidation: Display: Starting to validate 2 assets (1 associated objects such as actors)
+[2026.09.14-15.46.34:156][882]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.09.14-15.46.34:159][882]AssetCheck: /Game/StormCloud/MI_StormCloud Validating asset
+[2026.09.14-15.46.34:159][882]AssetCheck: /Game/Maps/MainMenuMaps Validating asset
+[2026.09.14-15.46.34:159][882]LogContentValidation: Validated asset counts for 9 validators:
+[2026.09.14-15.46.34:159][882]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.09.14-15.46.34:159][882]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.09.14-15.46.34:159][882]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 2
+[2026.09.14-15.46.34:159][882]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.09.14-15.46.34:159][882]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.09.14-15.46.34:159][882]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.09.14-15.46.34:159][882]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.09.14-15.46.34:159][882]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.09.14-15.46.34:159][882]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
