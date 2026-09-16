@@ -1,171 +1,378 @@
-[7624:27188:0911/100151.154:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[7624:38844:0911/100151.639:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[7624:27188:0911/100151.873:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[23736:27672:0911/100156.365:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-09161E1A8247342949D9B6BF76992FDD will be ignored
-[7624:27188:0911/100205.408:ERROR:device_event_log_impl.cc(196)] [10:02:05.069] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
-[7624:27188:0911/100247.744:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[7624:27188:0911/100252.412:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[7624:27188:0911/100257.412:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[7624:27188:0911/100302.412:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[7624:27188:0911/100307.412:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[7624:27188:0911/100312.415:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[7624:27188:0911/100317.415:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[7624:27188:0911/100332.414:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[7624:27188:0911/100443.091:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[7624:27188:0911/100528.530:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[7624:27188:0911/100533.619:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[12008:24976:0911/100648.098:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(103,1-6): warning X4000: use of potentially uninitialized variable (dyn_index_vec4_float4_int)
-
-[12008:17928:0911/100648.344:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(136,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
-C:\fakepath(138,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
-C:\fakepath(174,1): warning X4000: use of potentially uninitialized variable (f_u_int_int_int)
-
-[12008:17928:0911/100649.213:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
-
-[12008:21440:0911/100649.229:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
-
-[12008:37244:0911/100649.251:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
-
-[12008:16228:0911/100649.578:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(303,1): warning X4000: use of potentially uninitialized variable (f_computeTaa)
-
-[12008:9164:0911/100655.053:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.069:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.077:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.082:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.113:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.148:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.156:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.161:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.165:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.183:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.201:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.206:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.220:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.240:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.255:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.271:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.288:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.317:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.326:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.336:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.354:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.371:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.388:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.403:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.422:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.444:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.454:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.470:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.489:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.514:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.523:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.537:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.554:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.569:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.587:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.603:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.621:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.638:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.655:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.671:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.688:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.724:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.736:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.755:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.784:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:9164:0911/100655.805:ERROR:gl_utils.cc(415)] [.WebGL-00000008033EB800] GL_INVALID_OPERATION: Active draw buffers with missing fragment shader outputs.
-[12008:24976:0911/101014.911:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(303,1): warning X4000: use of potentially uninitialized variable (f_computeTaa)
-
-[12008:17928:0911/101248.595:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(382,11-39): warning X4008: floating point division by zero
-C:\fakepath(382,11-39): warning X4008: floating point division by zero
-
-[7624:27188:0911/101951.569:ERROR:device_event_log_impl.cc(196)] [10:19:51.180] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
-[7624:27188:0911/101956.704:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[7624:22472:0911/102840.603:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,10]
-[7624:27188:0911/102840.821:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,10]
-[7624:27188:0911/102840.822:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,10]
-[7624:27188:0911/102840.822:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,10]
-[7624:27188:0911/102840.824:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,10]
-[7624:27188:0911/102840.830:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,13]
-[7624:27188:0911/102840.830:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,13]
-[7624:27188:0911/102840.831:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,13]
-[7624:27188:0911/102840.831:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,13]
-[7624:27188:0911/102843.388:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
-[7624:27188:0911/102843.389:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
-[7624:27188:0911/102904.558:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,20]
-[7624:27188:0911/102904.559:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,20]
-[7624:27188:0911/102904.559:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,20]
-[7624:27188:0911/102904.559:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,20]
-[7624:27188:0911/102904.561:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,23]
-[7624:27188:0911/102904.562:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,23]
-[7624:27188:0911/102904.562:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,23]
-[7624:27188:0911/102904.562:WARNING:browser_info.cc(345)] Returning a speculative frame for [12,23]
-[7624:27188:0911/102905.062:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
-[7624:27188:0911/102905.062:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
-[12008:9164:0911/102923.578:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[12008:9164:0911/102923.580:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[12008:9164:0911/102923.580:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[12008:9164:0911/102923.582:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[12008:9164:0911/102923.583:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[12008:9164:0911/102923.583:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[12008:9164:0911/102923.584:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[12008:9164:0911/102923.585:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[12008:9164:0911/102923.585:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[12008:9164:0911/102923.585:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
-[37684:42120:0911/102925.264:ERROR:ffmpeg_common.cc(965)] Unsupported pixel format: -1
-[37144:38476:0911/103105.999:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 11-DDBE8593E395F2851DB6A1C80AA4293C will be ignored
-[7624:27188:0911/104014.872:ERROR:device_event_log_impl.cc(196)] [10:40:14.754] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
-[7624:27188:0911/104014.872:ERROR:device_event_log_impl.cc(196)] [10:40:14.780] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
-[7624:27188:0911/104014.872:ERROR:device_event_log_impl.cc(196)] [10:40:14.790] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: Aucune donnée n’est disponible. (0x103)
-[7624:27188:0911/104015.207:ERROR:device_event_log_impl.cc(196)] [10:40:14.980] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
-[7624:22472:0911/104925.975:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,10]
-[7624:27188:0911/104926.057:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,10]
-[7624:27188:0911/104926.057:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,10]
-[7624:27188:0911/104926.057:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,10]
-[7624:27188:0911/104926.057:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,10]
-[7624:27188:0911/104926.059:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,13]
-[7624:27188:0911/104926.059:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,13]
-[7624:27188:0911/104926.059:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,13]
-[7624:27188:0911/104926.059:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,13]
-[7624:27188:0911/104926.679:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
-[7624:27188:0911/104926.679:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
-[7624:27188:0911/104952.416:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,20]
-[7624:27188:0911/104952.416:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,20]
-[7624:27188:0911/104952.416:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,20]
-[7624:27188:0911/104952.416:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,20]
-[7624:27188:0911/104952.419:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,23]
-[7624:27188:0911/104952.419:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,23]
-[7624:27188:0911/104952.419:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,23]
-[7624:27188:0911/104952.419:WARNING:browser_info.cc(345)] Returning a speculative frame for [21,23]
-[7624:27188:0911/104952.806:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
-[7624:27188:0911/104952.806:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
-[17416:19212:0911/105007.875:ERROR:ffmpeg_common.cc(965)] Unsupported pixel format: -1
-[32396:26816:0911/105111.838:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 17-1515D46CF823740FABFCB4EC54CF5010 will be ignored
-[33708:21944:0911/110959.611:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 1A-47FFA1B7F8D9D53AAF30E3C2245EC82F will be ignored
-[12008:40300:0911/111319.534:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(103,1-6): warning X4000: use of potentially uninitialized variable (dyn_index_vec4_float4_int)
-
-[12008:37244:0911/111319.683:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(136,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
-C:\fakepath(138,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
-C:\fakepath(174,1): warning X4000: use of potentially uninitialized variable (f_u_int_int_int)
-
-[12008:37244:0911/111320.506:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
-
-[12008:16608:0911/111320.714:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(382,11-39): warning X4008: floating point division by zero
-C:\fakepath(382,11-39): warning X4008: floating point division by zero
-
-[12008:24976:0911/111320.717:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
-C:\fakepath(303,1): warning X4000: use of potentially uninitialized variable (f_computeTaa)
-
-[7624:27188:0911/121021.604:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[2004:31192:0914/151534.117:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[2004:31192:0914/151534.618:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[37268:29312:0914/151538.606:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-9180334651FD7F8916702C88B7C7799B will be ignored
+[2004:31192:0914/155641.552:ERROR:device_event_log_impl.cc(196)] [15:56:41.466] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[2004:31192:0914/162601.382:ERROR:device_event_log_impl.cc(196)] [16:26:01.223] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[2004:31192:0914/164450.595:ERROR:device_event_log_impl.cc(196)] [16:44:50.578] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[25200:19172:0914/164719.326:VERBOSE1:video_capture_oracle.cc(91)] Capture size auto-throttling is now enabled.
+[25200:19172:0914/164719.326:VERBOSE1:video_capture_oracle.cc(120)] Capture size auto-throttling is now disabled.
+[25200:19172:0914/164719.326:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 2x2
+[25200:19172:0914/164719.328:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 640x360 to 2x2 (100% of ideal size)
+[25200:19172:0914/164719.770:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 2x2
+[25200:19172:0914/164719.856:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1253x712
+[25200:19172:0914/164719.856:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 2x2 to 1253x712 (100% of ideal size)
+[25200:19172:0914/164719.856:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1253x712
+[2004:31192:0914/164724.912:ERROR:browser_info_manager.cc(781)] Timeout of new browser info response for frame A-D04950F2AD16707F117DB45BBB547006 (has_rfh=0)
+[25200:19172:0914/164724.944:VERBOSE1:video_capture_oracle.cc(91)] Capture size auto-throttling is now enabled.
+[25200:19172:0914/164724.944:VERBOSE1:video_capture_oracle.cc(120)] Capture size auto-throttling is now disabled.
+[25200:19172:0914/164724.944:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1253x712
+[25200:19172:0914/164724.944:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 640x360 to 1253x712 (100% of ideal size)
+[10760:15336:0914/164724.954:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 7-3EE9201C37E82D8DF5674493EFB11E2F will be ignored
+[25200:19172:0914/164725.537:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1253x712
+[25200:19172:0914/164727.812:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #17).
+[25200:19172:0914/164727.835:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #17).
+[25200:19172:0914/164728.030:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #21).
+[25200:19172:0914/164728.045:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #21).
+[25200:19172:0914/164728.062:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #21).
+[25200:19172:0914/164728.080:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #21).
+[25200:19172:0914/164728.095:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #21).
+[25200:19172:0914/164728.113:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #21).
+[25200:19172:0914/164728.130:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #21).
+[25200:19172:0914/164728.146:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #21).
+[25200:19172:0914/164728.163:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #21).
+[25200:19172:0914/164728.179:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #21).
+[25200:19172:0914/164728.202:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #21).
+[25200:19172:0914/164728.296:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #21).
+[25200:19172:0914/164728.984:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #33).
+[25200:19172:0914/164729.056:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #36).
+[25200:19172:0914/164738.588:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #89).
+[25200:19172:0914/164738.611:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #89).
+[25200:19172:0914/164738.627:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #89).
+[25200:19172:0914/164738.636:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #89).
+[25200:19172:0914/164738.695:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #91).
+[25200:19172:0914/164738.712:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #91).
+[25200:19172:0914/164738.728:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #91).
+[25200:19172:0914/164738.745:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #91).
+[25200:19172:0914/164738.795:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #93).
+[25200:19172:0914/164738.811:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #93).
+[25200:19172:0914/164738.828:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #93).
+[25200:19172:0914/164741.783:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #115).
+[25200:19172:0914/164742.115:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #126).
+[25200:19172:0914/164742.131:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #126).
+[25200:19172:0914/164742.165:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #127).
+[25200:19172:0914/164742.181:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #127).
+[25200:19172:0914/164742.200:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #127).
+[25200:19172:0914/164742.215:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #127).
+[25200:19172:0914/164742.282:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #130).
+[25200:19172:0914/164742.296:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #130).
+[25200:19172:0914/164742.351:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #132).
+[25200:19172:0914/164742.364:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #132).
+[25200:19172:0914/164742.414:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #134).
+[25200:19172:0914/164742.434:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #134).
+[25200:19172:0914/164742.448:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #134).
+[25200:19172:0914/164742.501:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #136).
+[25200:19172:0914/164742.517:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #136).
+[25200:19172:0914/164742.533:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #136).
+[25200:19172:0914/164742.580:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #138).
+[25200:19172:0914/164742.597:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #138).
+[25200:19172:0914/164742.617:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #138).
+[25200:19172:0914/164742.665:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #140).
+[25200:19172:0914/164742.680:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #140).
+[25200:19172:0914/164742.699:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #140).
+[25200:19172:0914/164742.748:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #142).
+[25200:19172:0914/164742.764:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #142).
+[25200:19172:0914/164742.782:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #142).
+[25200:19172:0914/164743.146:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #153).
+[25200:19172:0914/164743.163:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #153).
+[25200:19172:0914/164743.179:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #153).
+[25200:19172:0914/164743.197:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #153).
+[25200:19172:0914/164743.212:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #153).
+[25200:19172:0914/164743.228:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #153).
+[25200:19172:0914/164743.244:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #153).
+[25200:19172:0914/164743.493:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #153).
+[25200:19172:0914/164743.663:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #155).
+[25200:19172:0914/164743.678:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #155).
+[25200:19172:0914/164743.696:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #155).
+[25200:19172:0914/164743.761:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #158).
+[25200:19172:0914/164743.779:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #158).
+[25200:19172:0914/164743.796:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #158).
+[25200:19172:0914/164743.811:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #158).
+[25200:19172:0914/164743.878:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #161).
+[25200:19172:0914/164743.895:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #161).
+[25200:19172:0914/164747.365:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #194).
+[25200:19172:0914/164747.381:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #194).
+[25200:19172:0914/164747.399:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #194).
+[25200:19172:0914/164747.464:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #197).
+[25200:19172:0914/164747.631:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #199).
+[25200:19172:0914/164747.649:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #199).
+[25200:19172:0914/164747.665:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #199).
+[25200:19172:0914/164747.680:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #199).
+[25200:19172:0914/164747.714:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #200).
+[25200:19172:0914/164747.732:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #200).
+[25200:19172:0914/164747.748:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #200).
+[25200:19172:0914/164747.764:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #200).
+[25200:19172:0914/164747.798:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #201).
+[25200:19172:0914/164747.815:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #201).
+[25200:19172:0914/164747.830:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #201).
+[25200:19172:0914/164747.850:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #201).
+[25200:19172:0914/164747.899:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #203).
+[25200:19172:0914/164747.915:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #203).
+[25200:19172:0914/164747.933:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #203).
+[25200:19172:0914/164748.662:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #220).
+[25200:19172:0914/164748.679:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #220).
+[25200:19172:0914/164748.694:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #220).
+[25200:19172:0914/164748.712:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #220).
+[25200:19172:0914/164748.745:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #221).
+[25200:19172:0914/164748.795:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #223).
+[25200:19172:0914/164748.812:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #223).
+[25200:19172:0914/164748.829:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #223).
+[25200:19172:0914/164748.861:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #224).
+[25200:19172:0914/164748.880:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #224).
+[25200:19172:0914/164748.894:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #224).
+[25200:19172:0914/164748.911:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #224).
+[25200:19172:0914/164748.945:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #225).
+[25200:19172:0914/164749.230:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #230).
+[25200:19172:0914/164749.246:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #230).
+[25200:19172:0914/164749.281:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #231).
+[25200:19172:0914/164749.297:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #231).
+[25200:19172:0914/164749.313:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #231).
+[25200:19172:0914/164749.332:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #231).
+[25200:19172:0914/164749.379:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #233).
+[25200:19172:0914/164749.399:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #233).
+[25200:19172:0914/164749.416:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #233).
+[25200:19172:0914/164751.070:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #247).
+[25200:19172:0914/164755.814:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #280).
+[25200:19172:0914/164755.846:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #281).
+[25200:19172:0914/164755.863:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #281).
+[25200:19172:0914/164755.880:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #281).
+[25200:19172:0914/164755.897:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #281).
+[25200:19172:0914/164755.913:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #281).
+[25200:19172:0914/164755.929:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #281).
+[25200:19172:0914/164755.964:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #282).
+[25200:19172:0914/164755.979:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #282).
+[25200:19172:0914/164756.712:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #301).
+[25200:19172:0914/164756.729:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #301).
+[25200:19172:0914/164757.130:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #310).
+[25200:19172:0914/164757.262:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #312).
+[25200:19172:0914/164757.296:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #313).
+[25200:19172:0914/164757.311:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #313).
+[25200:19172:0914/164757.344:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #314).
+[25200:19172:0914/164757.362:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #314).
+[25200:19172:0914/164757.377:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #314).
+[25200:19172:0914/164757.394:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #314).
+[25200:19172:0914/164757.411:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #314).
+[25200:19172:0914/164757.428:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #314).
+[25200:19172:0914/164757.444:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #314).
+[25200:19172:0914/164757.461:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #314).
+[25200:19172:0914/164757.479:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #314).
+[25200:19172:0914/164757.495:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #314).
+[25200:19172:0914/164920.896:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #334).
+[25200:19172:0914/164920.926:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #335).
+[25200:19172:0914/164922.510:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #348).
+[25200:19172:0914/164922.525:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #348).
+[25200:19172:0914/164922.541:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #348).
+[25200:19172:0914/164922.575:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164922.592:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164922.609:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164922.626:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164922.644:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164922.660:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164922.675:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164922.693:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164922.710:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164922.726:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164922.743:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164922.759:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164922.775:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #349).
+[25200:19172:0914/164923.444:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #358).
+[25200:19172:0914/164925.727:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #371).
+[25200:19172:0914/164925.792:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #374).
+[25200:19172:0914/164925.910:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #380).
+[25200:19172:0914/164925.926:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #380).
+[25200:19172:0914/164925.943:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #380).
+[25200:19172:0914/164925.963:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #380).
+[25200:19172:0914/164926.009:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #382).
+[25200:19172:0914/164926.025:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #382).
+[25200:19172:0914/164926.043:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #382).
+[25200:19172:0914/164926.076:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #383).
+[25200:19172:0914/164926.093:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #383).
+[25200:19172:0914/164927.142:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #398).
+[25200:19172:0914/164927.164:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #398).
+[25200:19172:0914/164927.577:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #411).
+[25200:19172:0914/164927.595:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #411).
+[25200:19172:0914/164929.193:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #427).
+[25200:19172:0914/164930.808:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #443).
+[25200:19172:0914/164930.826:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #443).
+[25200:19172:0914/164930.843:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #443).
+[25200:19172:0914/164930.892:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #445).
+[25200:19172:0914/164930.910:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #445).
+[25200:19172:0914/164930.927:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #445).
+[25200:19172:0914/164930.944:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #445).
+[25200:19172:0914/164930.959:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #445).
+[25200:19172:0914/164930.980:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #445).
+[25200:19172:0914/164931.010:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #446).
+[25200:19172:0914/164931.091:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #448).
+[25200:19172:0914/164931.141:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #450).
+[25200:19172:0914/164931.158:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #450).
+[25200:19172:0914/164931.175:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #450).
+[25200:19172:0914/164931.224:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #452).
+[25200:19172:0914/164931.241:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #452).
+[25200:19172:0914/164931.290:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #454).
+[25200:19172:0914/164931.308:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #454).
+[25200:19172:0914/164931.325:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #454).
+[25200:19172:0914/164931.460:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #459).
+[25200:19172:0914/164931.476:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #459).
+[25200:19172:0914/164931.494:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #459).
+[25200:19172:0914/164931.526:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #460).
+[25200:19172:0914/164931.542:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #460).
+[25200:19172:0914/164931.560:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #460).
+[25200:19172:0914/164931.578:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #460).
+[25200:19172:0914/164931.625:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #462).
+[25200:19172:0914/164931.643:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #462).
+[25200:19172:0914/164931.659:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #462).
+[25200:19172:0914/164931.809:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #466).
+[25200:19172:0914/164931.858:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #468).
+[25200:19172:0914/164931.876:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #468).
+[25200:19172:0914/164931.892:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #468).
+[25200:19172:0914/164931.959:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #471).
+[25200:19172:0914/164931.978:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #471).
+[25200:19172:0914/164932.009:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #472).
+[25200:19172:0914/164932.044:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #472).
+[25200:19172:0914/164932.061:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #472).
+[25200:19172:0914/164932.146:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #476).
+[25200:19172:0914/164932.192:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #478).
+[25200:19172:0914/164932.210:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #478).
+[25200:19172:0914/164932.228:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #478).
+[25200:19172:0914/164932.261:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #479).
+[25200:19172:0914/164932.274:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #479).
+[25200:19172:0914/164932.292:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #479).
+[25200:19172:0914/164932.311:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #479).
+[25200:19172:0914/164932.510:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #484).
+[25200:19172:0914/164932.525:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #484).
+[25200:19172:0914/164932.543:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #484).
+[25200:19172:0914/164932.560:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #484).
+[25200:19172:0914/164932.609:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #486).
+[25200:19172:0914/164932.625:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #486).
+[25200:19172:0914/164932.642:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #486).
+[25200:19172:0914/164932.676:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #487).
+[25200:19172:0914/164932.694:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #487).
+[25200:19172:0914/164933.026:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #494).
+[25200:19172:0914/164933.042:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #494).
+[25200:19172:0914/164933.078:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #495).
+[25200:19172:0914/164933.093:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #495).
+[25200:19172:0914/164933.110:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #495).
+[25200:19172:0914/164933.126:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #495).
+[25200:19172:0914/164933.159:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #496).
+[25200:19172:0914/164933.175:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #496).
+[25200:19172:0914/164933.192:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #496).
+[25200:19172:0914/164933.259:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #497).
+[25200:19172:0914/164933.274:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #497).
+[25200:19172:0914/164933.342:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #500).
+[25200:19172:0914/164933.428:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #504).
+[25200:19172:0914/164933.443:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #504).
+[25200:19172:0914/164933.458:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #504).
+[25200:19172:0914/164933.511:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #506).
+[25200:19172:0914/164933.526:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #506).
+[25200:19172:0914/164933.542:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #506).
+[25200:19172:0914/164933.576:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #507).
+[25200:19172:0914/164933.624:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #507).
+[25200:19172:0914/164934.208:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #519).
+[25200:19172:0914/164934.243:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #520).
+[25200:19172:0914/164934.260:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #520).
+[25200:19172:0914/164934.277:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #520).
+[25200:19172:0914/164934.293:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #520).
+[25200:19172:0914/164934.342:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #522).
+[25200:19172:0914/164934.359:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #522).
+[25200:19172:0914/164934.374:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #522).
+[25200:19172:0914/164934.408:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #523).
+[25200:19172:0914/164934.426:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #523).
+[25200:19172:0914/164934.443:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #523).
+[25200:19172:0914/164934.459:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #523).
+[25200:19172:0914/164935.742:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #540).
+[25200:19172:0914/164935.758:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #540).
+[25200:19172:0914/164935.775:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #540).
+[25200:19172:0914/164935.808:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #541).
+[25200:19172:0914/164935.828:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #541).
+[25200:19172:0914/164935.843:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #541).
+[25200:19172:0914/164936.011:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #544).
+[25200:19172:0914/164936.025:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #544).
+[25200:19172:0914/164936.193:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #547).
+[25200:19172:0914/164936.226:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #548).
+[25200:19172:0914/164936.245:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #548).
+[25200:19172:0914/164936.259:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #548).
+[25200:19172:0914/164936.275:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #548).
+[25200:19172:0914/164936.677:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #557).
+[25200:19172:0914/164936.709:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #558).
+[25200:19172:0914/164936.724:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #558).
+[25200:19172:0914/164936.743:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #558).
+[25200:19172:0914/164936.761:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #558).
+[25200:19172:0914/164937.359:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #571).
+[25200:19172:0914/164937.374:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #571).
+[25200:19172:0914/164937.424:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #573).
+[25200:19172:0914/164937.443:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #573).
+[25200:19172:0914/164938.808:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #586).
+[25200:19172:0914/164938.825:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #586).
+[25200:19172:0914/164938.890:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #589).
+[25200:19172:0914/164938.907:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #589).
+[25200:19172:0914/164939.624:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #604).
+[25200:19172:0914/164939.676:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #606).
+[25200:19172:0914/164939.694:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #606).
+[25200:19172:0914/164939.709:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #606).
+[25200:19172:0914/164939.728:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #606).
+[25200:19172:0914/164939.758:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #607).
+[25200:19172:0914/164940.241:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #617).
+[25200:19172:0914/164940.291:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #619).
+[25200:19172:0914/164940.306:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #619).
+[25200:19172:0914/164940.325:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #619).
+[25200:19172:0914/164940.340:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #619).
+[25200:19172:0914/164942.691:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #643).
+[25200:19172:0914/164942.727:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #644).
+[25200:19172:0914/164942.743:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #644).
+[25200:19172:0914/164942.759:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #644).
+[25200:19172:0914/164942.774:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #644).
+[25200:19172:0914/164942.809:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #645).
+[25200:19172:0914/164942.825:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #645).
+[25200:19172:0914/164942.841:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #645).
+[25200:19172:0914/164943.875:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #660).
+[25200:19172:0914/164943.893:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #660).
+[25200:19172:0914/164943.908:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #660).
+[25200:19172:0914/164943.943:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #661).
+[25200:19172:0914/164943.960:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #661).
+[25200:19172:0914/164943.975:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #661).
+[25200:19172:0914/164943.991:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #661).
+[25200:19172:0914/164944.807:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #678).
+[25200:19172:0914/164944.823:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #678).
+[25200:19172:0914/164944.891:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #681).
+[25200:19172:0914/164944.906:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #681).
+[25200:19172:0914/164950.674:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #719).
+[25200:19172:0914/164950.708:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #720).
+[25200:19172:0914/164950.726:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #720).
+[25200:19172:0914/164952.426:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #735).
+[25200:19172:0914/164952.445:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #735).
+[25200:19172:0914/164952.459:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #735).
+[25200:19172:0914/164957.092:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #762).
+[25200:19172:0914/164957.142:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #764).
+[25200:19172:0914/164957.159:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #764).
+[25200:19172:0914/164957.174:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #764).
+[25200:19172:0914/164957.191:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #764).
+[25200:19172:0914/164958.692:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #779).
+[25200:19172:0914/164958.709:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #779).
+[25200:19172:0914/165001.965:VERBOSE1:video_capture_oracle.cc(91)] Capture size auto-throttling is now enabled.
+[25200:19172:0914/165001.965:VERBOSE1:video_capture_oracle.cc(120)] Capture size auto-throttling is now disabled.
+[25200:19172:0914/165001.965:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 2x2
+[25200:19172:0914/165001.965:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 640x360 to 2x2 (100% of ideal size)
+[2004:31192:0914/165002.667:ERROR:menu_runner_views_aura.cc(24)] Window handle is required for default OSR context menu.
+[2004:31192:0914/165002.667:ERROR:menu_manager.cc(198)] Default context menu implementation is not available; canceling the menu
+[25200:19172:0914/165002.696:VERBOSE1:video_capture_oracle.cc(91)] Capture size auto-throttling is now enabled.
+[25028:24072:0914/165002.696:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame B-2ABE020696330DB5E025A4BAB91BC8A5 will be ignored
+[25200:19172:0914/165002.696:VERBOSE1:video_capture_oracle.cc(120)] Capture size auto-throttling is now disabled.
+[25200:19172:0914/165002.696:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 2x2
+[25200:19172:0914/165002.696:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 640x360 to 2x2 (100% of ideal size)
+[25200:19172:0914/165003.456:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1253x712
+[25200:19172:0914/165003.456:VERBOSE1:capture_resolution_chooser.cc(157)] Recomputed capture size from 2x2 to 1253x712 (100% of ideal size)
+[25200:19172:0914/165003.456:VERBOSE1:capture_resolution_chooser.cc(205)] Recomputed snapped frame sizes: 1253x712
+[25200:19172:0914/165004.718:VERBOSE1:video_capture_oracle.cc(250)] Client rejects proposal to capture frame (at #16).
+[2004:31924:0914/172826.481:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[25616:13228:0914/172826.507:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[2004:31924:0914/172831.485:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[25616:13228:0914/172831.530:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[2004:31924:0914/172841.493:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[25616:13228:0914/172841.547:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[2004:31924:0914/172901.499:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[25616:13228:0914/172901.570:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[2004:31192:0914/175237.649:WARNING:sad_tab.cc(255)] Tab Killed: https://www.fab.com/
+[2004:31192:0914/175238.270:ERROR:gpu_process_host.cc(1007)] GPU process exited unexpectedly: exit_code=1073807364
+[2004:31192:0914/175238.270:WARNING:gpu_process_host.cc(1441)] The GPU process has crashed 1 time(s)
+[2004:31192:0914/175238.333:ERROR:network_service_instance_impl.cc(608)] Network service crashed, restarting service.
+[30332:16972:0914/175239.321:WARNING:dns_config_service_win.cc(605)] Failed to read DnsConfig.
+[2004:31192:0914/175243.469:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
