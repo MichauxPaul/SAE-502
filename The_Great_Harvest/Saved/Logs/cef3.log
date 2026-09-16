@@ -1,10 +1,6 @@
-[17460:29552:0915/143513.338:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[17460:20848:0915/143513.720:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[17460:29552:0915/143513.911:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[25692:33080:0915/143519.731:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-8FBA34B84C97A3FB085A253F3E96BCC8 will be ignored
-[17460:29552:0915/143524.521:ERROR:device_event_log_impl.cc(196)] [14:35:24.492] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
-[28404:18556:0915/143738.398:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 7-72ECABDB0D72631E71AE41B2B789B486 will be ignored
-[17460:29552:0915/151015.324:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[17460:29552:0915/160424.413:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[11992:37964:0915/161907.111:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame B-D15F3DAB34CABD21865C38EF63DBDA5B will be ignored
-[17460:29552:0915/173545.859:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[23704:36676:0916/135808.517:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[23704:17084:0916/135808.904:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[23704:36676:0916/135809.116:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[5752:21552:0916/135813.043:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-4ACDFE8C19E4AF8CC2867124D4031557 will be ignored
+[23704:36676:0916/135817.970:ERROR:device_event_log_impl.cc(196)] [13:58:17.890] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[23704:36676:0916/144320.004:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
