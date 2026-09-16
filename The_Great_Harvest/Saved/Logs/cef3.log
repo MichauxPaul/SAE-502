@@ -1,6 +1,7 @@
-[23704:36676:0916/135808.517:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[23704:17084:0916/135808.904:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[23704:36676:0916/135809.116:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[5752:21552:0916/135813.043:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-4ACDFE8C19E4AF8CC2867124D4031557 will be ignored
-[23704:36676:0916/135817.970:ERROR:device_event_log_impl.cc(196)] [13:58:17.890] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
-[23704:36676:0916/144320.004:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[30860:7772:0916/170400.071:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[30860:12656:0916/170400.492:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[30860:7772:0916/170400.771:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[22556:38096:0916/170404.992:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-5AF9FA1DF7D74040458E2A3AC544EF96 will be ignored
+[30860:7772:0916/170410.449:ERROR:device_event_log_impl.cc(196)] [17:04:10.386] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Élément introuvable. (0x490)
+[16004:34976:0916/171321.583:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 7-E99638ECD0492E8B9A9BEF13EC1DB721 will be ignored
+[30860:7772:0916/171825.740:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
