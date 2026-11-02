@@ -13,3 +13,4 @@ The_Great_Harvest/Content/Foliage_Meshingun/Foliage_01_General/Mesh/TrueNanite/S
 The_Great_Harvest/Content/Foliage_Meshingun/Foliage_01_General/Mesh/TrueNanite/SM_Maple_01_Autumn_NoAlpha.uasset filter=lfs diff=lfs merge=lfs -text
 The_Great_Harvest/Content/Foliage_Meshingun/Foliage_01_General/Mesh/TrueNanite/SM_Oak_01_Autumn_NoAlpha.uasset filter=lfs diff=lfs merge=lfs -text
 The_Great_Harvest/Content/Forest_Environment_Set/Maps/Forest_Environment_Set_Map_Overview_Map_BuiltData.uasset filter=lfs diff=lfs merge=lfs -text
+The_Great_Harvest/Intermediate/CachedAssetRegistry/CachedAssetRegistry_0_85F9AD09448E8BBE646478BB24EE2267.bin filter=lfs diff=lfs merge=lfs -text
