@@ -5194,3 +5194,125 @@ To disable this warning set CommonUI.Debug.CheckGameViewportClientValid=0 under 
 [2026.11.06-15.35.07:985][411]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4845.136230
 [2026.11.06-15.35.08:194][425]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.11.06-15.35.08:194][425]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4845.331055, Update Interval: 313.401886
+[2026.11.06-15.38.24:745][348]LogTerminal: Display: HandleCanCloseEditor: Terminals=0, Active=0, Window=5.0s.
+[2026.11.06-15.38.24:802][348]LogUObjectHash: Compacting FUObjectHashTables data took   2.91ms
+[2026.11.06-15.38.25:166][348]LogStall: Shutdown...
+[2026.11.06-15.38.25:178][348]LogStall: Shutdown complete.
+[2026.11.06-15.38.25:344][348]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.11.06-15.38.25:345][348]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.06-15.38.25:648][348]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.11.06-15.38.25:648][348]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.11.06-15.38.25:648][348]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.06-15.38.25:832][348]LogFileManager: Warning: MoveFile was unable to move '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EditorPerProjectUserSettingsA8D54F6B418E88DD6747188CBDF53A2F.tmp' to 'C:/Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.11.06-15.38.25:832][348]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.11.06-15.38.25:832][348]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2026.11.06-15.38.25:832][348]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.06-15.38.26:047][348]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2026.11.06-15.38.26:047][348]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.06-15.38.26:084][348]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.11.06-15.38.26:084][348]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.06-15.38.26:240][348]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.11.06-15.38.26:240][348]LogWorld: UWorld::CleanupWorld for World_10, bSessionEnded=true, bCleanupResources=true
+[2026.11.06-15.38.26:240][348]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.06-15.38.26:327][348]LogSlate: Window 'The_Great_Harvest - Unreal Editor' being destroyed
+[2026.11.06-15.38.26:333][348]LogFileManager: Warning: MoveFile was unable to move '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EditorPerProjectUserSettingsA8D54F6B418E88DD6747188CBDF53A2F.tmp' to 'C:/Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.11.06-15.38.26:835][348]LogFileManager: Warning: MoveFile was unable to move '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EditorPerProjectUserSettingsA8D54F6B418E88DD6747188CBDF53A2F.tmp' to 'C:/Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.11.06-15.38.26:940][348]LogUObjectHash: Compacting FUObjectHashTables data took   3.00ms
+[2026.11.06-15.38.27:004][348]Cmd: QUIT_EDITOR
+[2026.11.06-15.38.27:005][348]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.11.06-15.38.27:044][349]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.11.06-15.38.27:057][349]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.11.06-15.38.27:058][349]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.11.06-15.38.27:079][349]LogWorld: UWorld::CleanupWorld for TestMap, bSessionEnded=true, bCleanupResources=true
+[2026.11.06-15.38.27:079][349]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.11.06-15.38.27:080][349]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.06-15.38.27:080][349]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Maps/TestMap/TestMap.TestMap
+[2026.11.06-15.38.27:083][349]LogMovieScene: USequencerBakeSubsystem subsystem deinitialized.
+[2026.11.06-15.38.27:192][349]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2026.11.06-15.38.27:235][349]LogToolsetRegistry: Display: Unregistering Toolset ToolsetRegistry.AgentSkillToolset
+[2026.11.06-15.38.27:238][349]LogModelContextProtocol: Tool search enabled: registered 3 meta-tools (18 toolsets discoverable via list_toolsets)
+[2026.11.06-15.38.27:256][349]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.11.06-15.38.27:285][349]LogWorld: UWorld::CleanupWorld for World_11, bSessionEnded=true, bCleanupResources=true
+[2026.11.06-15.38.27:285][349]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.06-15.38.27:300][349]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.11.06-15.38.27:300][349]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.06-15.38.27:305][349]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.11.06-15.38.27:305][349]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.06-15.38.27:312][349]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.11.06-15.38.27:312][349]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.06-15.38.27:335][349]LogFileManager: Warning: MoveFile was unable to move '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EditorPerProjectUserSettingsA8D54F6B418E88DD6747188CBDF53A2F.tmp' to 'C:/Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.11.06-15.38.27:340][349]LogRuntimeTelemetry: Recording EnginePreExit events
+[2026.11.06-15.38.27:353][349]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2026.11.06-15.38.27:462][349]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerWasapi)...
+[2026.11.06-15.38.27:462][349]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.11.06-15.38.27:462][349]LogAudio: Display: Audio Device unregistered from world 'TestMap'.
+[2026.11.06-15.38.27:462][349]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.11.06-15.38.27:462][349]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=1, StreamState=4
+[2026.11.06-15.38.27:477][349]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.06-15.38.27:506][349]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.11.06-15.38.27:506][349]LogAudio: Display: Audio Device Manager Shutdown
+[2026.11.06-15.38.27:530][349]LogWindowsTextInputMethodSystem: Activated input method: Français (France) - (Keyboard).
+[2026.11.06-15.38.27:544][349]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.11.06-15.38.27:551][349]LogExit: Preparing to exit.
+[2026.11.06-15.38.27:837][349]LogFileManager: Warning: MoveFile was unable to move '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EditorPerProjectUserSettingsA8D54F6B418E88DD6747188CBDF53A2F.tmp' to 'C:/Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.11.06-15.38.28:339][349]LogFileManager: Warning: MoveFile was unable to move '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EditorPerProjectUserSettingsA8D54F6B418E88DD6747188CBDF53A2F.tmp' to 'C:/Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.11.06-15.38.28:842][349]LogFileManager: Warning: MoveFile was unable to move '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EditorPerProjectUserSettingsA8D54F6B418E88DD6747188CBDF53A2F.tmp' to 'C:/Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.11.06-15.38.29:345][349]LogFileManager: Warning: MoveFile was unable to move '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EditorPerProjectUserSettingsA8D54F6B418E88DD6747188CBDF53A2F.tmp' to 'C:/Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.11.06-15.38.29:558][349]LogUObjectHash: Compacting FUObjectHashTables data took  11.95ms
+[2026.11.06-15.38.29:566][349]LogPython: Display: Object '/EditorToolset/Python/editor_toolset/toolsets/blueprint_node_PY.PinID' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.06-15.38.29:566][349]LogPython: Display: Object '/EditorToolset/Python/editor_toolset/toolsets/blueprint_node_PY.PinInfo' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.06-15.38.29:566][349]LogPython: Display: Object '/EditorToolset/Python/editor_toolset/toolsets/blueprint_node_PY.NodeInfo' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.06-15.38.29:566][349]LogPython: Display: Object '/EditorToolset/Python/editor_toolset/toolsets/material_PY.MaterialInputSource' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.06-15.38.29:566][349]LogPython: Display: Object '/EditorToolset/Python/editor_toolset/toolsets/material_instance_PY.MaterialParameter' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.06-15.38.29:566][349]LogPython: Display: Object '/EditorToolset/Python/editor_toolset/toolsets/programmatic_PY.ProgrammaticApiSupportedModule' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.06-15.38.29:566][349]LogPython: Display: Object '/EditorToolset/Python/editor_toolset/toolsets/programmatic_PY.ProgrammaticApiExecutionEnvironmentInfo' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.06-15.38.29:566][349]LogPython: Display: Object '/EditorToolset/Python/editor_toolset/toolsets/blueprint_PY.ContainerType' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.06-15.38.29:566][349]LogPython: Display: Object '/EditorToolset/Python/editor_toolset/toolsets/material_instance_PY.MaterialParameterType' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.06-15.38.29:566][349]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.11.06-15.38.29:847][349]LogFileManager: Warning: MoveFile was unable to move '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EditorPerProjectUserSettingsA8D54F6B418E88DD6747188CBDF53A2F.tmp' to 'C:/Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.11.06-15.38.30:349][349]LogFileManager: Warning: MoveFile was unable to move '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EditorPerProjectUserSettingsA8D54F6B418E88DD6747188CBDF53A2F.tmp' to 'C:/Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini' (Error Code 183), retrying in .5s...
+[2026.11.06-15.38.30:850][349]LogFileManager: Error: Error moving file '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/EditorPerProjectUserSettingsA8D54F6B418E88DD6747188CBDF53A2F.tmp' to 'C:/Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/Config/WindowsEditor/EditorPerProjectUserSettings.ini'.
+[2026.11.06-15.38.31:183][349]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.11.06-15.38.31:195][349]LogAssetRegistry: Display:   CachedAssetRegistry_0_85F9AD09448E8BBE646478BB24EE2267.bin: deleted (orphaned, unreferenced by any .ref)
+[2026.11.06-15.38.31:195][349]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 2 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 1 orphans deleted, 0 orphans locked (kept)
+[2026.11.06-15.38.31:201][349]LogEditorDataStorage: Deinitializing
+[2026.11.06-15.38.31:216][349]LogEditorDataStorage: De-initializing TEDS Compatibility.
+[2026.11.06-15.38.31:217][349]LogEditorDataStorage: De-initialized TEDS Compatibility.
+[2026.11.06-15.38.31:217][349]LogEditorDataStorage: De-initializing TEDS Core.
+[2026.11.06-15.38.31:217][349]LogEditorDataStorage: Resetting TEDS Core.
+[2026.11.06-15.38.31:229][349]LogEditorDataStorage: Reset TEDS Core.
+[2026.11.06-15.38.31:229][349]LogEditorDataStorage: De-initialized TEDS Core.
+[2026.11.06-15.38.31:671][349]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.11.06-15.38.31:832][349]LogExit: Editor shut down
+[2026.11.06-15.38.31:842][349]LogExit: Transaction tracking system shut down
+[2026.11.06-15.38.32:204][349]LogTemp: Actor being destructed
+[2026.11.06-15.38.32:580][349]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.11.06-15.38.32:580][349]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.11.06-15.38.32:680][349]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.11.06-15.38.32:680][349]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.11.06-15.38.34:736][349]LogExit: Object subsystem successfully closed.
+[2026.11.06-15.38.34:792][349]LogShaderCompilers: Display: Exiting ShaderCompilingThread
+[2026.11.06-15.38.35:215][349]LogMixManager: Begin MixManager::Suspend
+[2026.11.06-15.38.35:215][349]LogMixManager: End MixManager::Suspend
+[2026.11.06-15.38.36:237][349]LogDevice: Display: [Device_FX] Shutdown drained 3 native tasks (expected on fast exit)
+[2026.11.06-15.38.36:242][349]LogDevice: Display: [Device_Mem] Shutdown drained 3 native tasks (expected on fast exit)
+[2026.11.06-15.38.36:242][349]LogDevice: Display: [Device_MemCM] Shutdown drained 3 native tasks (expected on fast exit)
+[2026.11.06-15.38.36:242][349]LogDevice: Display: [Device_Disk] Shutdown drained 3 native tasks (expected on fast exit)
+[2026.11.06-15.38.36:242][349]LogDevice: Display: [Device_Null] Shutdown drained 3 native tasks (expected on fast exit)
+[2026.11.06-15.38.36:242][349]LogTextureGraphEngine: Destroying the TextureGraphEngine!
+[2026.11.06-15.38.36:702][349]LogObjectProfiler: Shutdown
+[2026.11.06-15.38.36:703][349]LogMemoryProfiler: Shutdown
+[2026.11.06-15.38.36:704][349]LogNetworkingProfiler: Shutdown
+[2026.11.06-15.38.36:704][349]LogLoadingProfiler: Shutdown
+[2026.11.06-15.38.36:705][349]LogTimingProfiler: Shutdown
+[2026.11.06-15.38.36:714][349]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.11.06-15.38.36:714][349]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2026.11.06-15.38.36:714][349]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDCameraTracesExtension] ...
+[2026.11.06-15.38.36:715][349]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDParticleExtraDataExtension] ...
+[2026.11.06-15.38.36:715][349]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FPerformanceMetricsExtension] ...
+[2026.11.06-15.38.37:684][349]LogChaosDD: Chaos Debug Draw Shutdown
+[2026.11.06-15.38.37:713][349]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 1 outstanding Http Requests:
+[2026.11.06-15.38.37:713][349]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BBC2DDD37-496B-A1AF-9CBD-72A423E3BA94%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.8.2-56702186%2B%2B%2BUE5%2BRelease-5.8&UserID=8fb444394871f28cb1be378fa0af1625%7C5c9be8d8a6214ce29ec14b546d14e981%7C95c14e34-0b1d-4e46-a3cc-3b890f9832fc&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2026.11.06-15.38.38:320][349]LogEOSShared: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2026.11.06-15.38.38:322][349]LogNFORDenoise: NFORDenoise function shutting down
+[2026.11.06-15.38.38:344][349]RenderDocPlugin: plugin has been unloaded.
