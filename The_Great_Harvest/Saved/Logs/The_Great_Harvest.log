@@ -6581,3 +6581,39 @@ To disable this warning set CommonUI.Debug.CheckGameViewportClientValid=0 under 
 [2026.12.21-13.20.26:081][260]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.12.21-13.20.26:081][260]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 17950.257812, Update Interval: 309.543762
 [2026.12.21-13.23.41:906][848]LogDerivedDataCache: C:/Users/Micpl/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:35.246 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 18212 files in 19655 folders with total size 1469 MiB.
+[2026.12.21-13.26.35:428][487]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 18320.015625
+[2026.12.21-13.26.36:428][490]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.21-13.26.36:428][490]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 18320.681641, Update Interval: 320.772125
+[2026.12.21-13.31.08:556][388]LogUObjectHash: Compacting FUObjectHashTables data took  10.45ms
+[2026.12.21-13.31.10:608][388]LogSlate: Window 'Save Content' being destroyed
+[2026.12.21-13.31.10:624][388]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.21-13.31.10:661][388]LogFileHelpers: Saving Package: /Game/PickUpObjet/BP_CadenaCode
+[2026.12.21-13.31.10:661][388]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/PickUpObjet/BP_CadenaCode] ([2] browsable assets)...
+[2026.12.21-13.31.10:661][388]OBJ SavePackage: Finished generating thumbnails for package [/Game/PickUpObjet/BP_CadenaCode]
+[2026.12.21-13.31.10:704][388]LogSavePackage: Moving output files for package: /Game/PickUpObjet/BP_CadenaCode
+[2026.12.21-13.31.10:705][388]LogSavePackage: Moving '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Saved/BP_CadenaCode158F82914BFA7CDEA06207AEC1BF4722.tmp' to '../../../../../../Users/Micpl/Desktop/BUT MMI/Année 3/Unreal/SAE-502/The_Great_Harvest/Content/PickUpObjet/BP_CadenaCode.uasset'
+[2026.12.21-13.31.10:722][388]LogFileHelpers: InternalPromptForCheckoutAndSave took 99.020 ms (total: 3.01 sec)
+[2026.12.21-13.31.10:733][388]LogFileHelpers: All files are already saved.
+[2026.12.21-13.31.10:774][388]LogContentValidation: Enabled validators:
+[2026.12.21-13.31.10:774][388]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.21-13.31.10:774][388]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.21-13.31.10:774][388]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.21-13.31.10:774][388]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.21-13.31.10:774][388]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.21-13.31.10:774][388]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.21-13.31.10:774][388]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.21-13.31.10:775][388]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.21-13.31.10:775][388]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.21-13.31.10:775][388]LogContentValidation: Display: Starting to validate 1 assets (0 associated objects such as actors)
+[2026.12.21-13.31.10:775][388]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.21-13.31.10:775][388]AssetCheck: /Game/PickUpObjet/BP_CadenaCode Validating asset
+[2026.12.21-13.31.10:775][388]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.21-13.31.10:775][388]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.21-13.31.10:775][388]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.21-13.31.10:775][388]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.12.21-13.31.10:775][388]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.21-13.31.10:775][388]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.21-13.31.10:775][388]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.21-13.31.10:775][388]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.21-13.31.10:775][388]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.21-13.31.10:775][388]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
